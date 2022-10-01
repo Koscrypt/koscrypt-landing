@@ -1,22 +1,15 @@
+import "../node_modules/react-modal-video/css/modal-video.css";
+import "../public/css/glitch.css";
+import "../public/css/plugins.css";
+// import "../public/css/style-update.css";
+import "../public/css/style.css";
+import "../styles/globals.css";
+
 import type { AppProps } from 'next/app'
-import { NextUIProvider } from '@nextui-org/react'
-import { ThemeProvider as NextThemesProvider } from 'next-themes'
-import { lightTheme, darkTheme } from '../themes/themes'
 
 function MyApp({ Component, pageProps }: AppProps) {
   return (
-    <NextThemesProvider
-      defaultTheme="system"
-      attribute="class"
-      value={{
-        light: lightTheme.className,
-        dark: darkTheme.className
-      }}
-    >
-      <NextUIProvider>
         <Component {...pageProps} />
-      </NextUIProvider>
-    </NextThemesProvider >
   )
 }
 

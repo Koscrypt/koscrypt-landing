@@ -1,0 +1,178 @@
+import React, { useState, useEffect } from 'react'
+import { customCursor } from '../../plugin/plugin';
+import emailjs from 'emailjs-com';
+import ApiKey from '../../services/email'
+
+export default function ContactDefault({ ActiveIndex }) {
+    const [trigger, setTrigger] = useState(false);
+    useEffect(() => {
+        // dataImage();
+        customCursor();
+    });
+
+    const [form, setForm] = useState({ Mail: "", Name: "",Subject:"Nuevo servicio solicitado", Message: "" });
+    const [active, setActive] = useState(null);
+    const [error, setError] = useState(false);
+    const [success, setSuccess] = useState(false);
+
+    const onChange = (e) => {
+        setForm({ ...form, [e.target.name]: e.target.value });
+    };
+
+    const { Mail, Name, Message } = form;
+
+    const onSubmit = (e) => {
+        e.preventDefault();
+        if (Mail && Name && Message) {
+            emailjs.send(ApiKey.SERVICE_ID, ApiKey.TEMPLATE_ID, form, ApiKey.USER_ID)
+            .then((res) => {
+                setSuccess(true);
+            },
+            (error) => {setError(true);
+                setTimeout(() => {
+                    setError(false);
+                }, 2000);}
+            )
+        } else {
+            setError(true);
+            setTimeout(() => {
+                setError(false);
+            }, 2000);
+        }
+    };
+
+    return (
+        <>
+            {/* <!-- CONTACT --> */}
+            <div className={ActiveIndex === 4 ? "cavani_tm_section active animated bounceIn" : "cavani_tm_section hidden animated"} id="contact_">
+                <div className="section_inner">
+                    <div className="cavani_tm_contact">
+                        <div className="cavani_tm_title">
+                            <span>Contactanos</span>
+                        </div>
+                        <div className="short_info">
+                            <ul>
+                                <li>
+                                    <div className="list_inner">
+                                        <i className="icon-location"></i>
+                                        <span>Bogota, Colombia</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div className="list_inner">
+                                        <i className="icon-mail-3"></i>
+                                        <span><a href="mailto:hello@apper.com">hello@apper.com</a></span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div className="list_inner">
+                                        <i className="icon-mobile"></i>
+                                        <span><a href="https://wa.me/573195899614?text=Hola%20me%20interesan%20los%20servicios">+57 319 589 96 14 </a></span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div className="form">
+                            <div className="left">
+                                <div className="fields">
+                                    {/* Contact Form */}
+                                    <form className="contact_form" onSubmit={(e) => onSubmit(e)}>
+                                        <div
+                                            className="returnmessage"
+                                            data-success="Your message has been received, we will contact you soon."
+                                            style={{ display: success ? "block" : "none" }}
+                                        >
+                                            <span className="contact_success">
+                                                Tu mensaje ha sido recibido, te contactaremos pronto.
+                                            </span>
+                                        </div>
+                                        <div
+                                            className="empty_notice"
+                                            style={{ display: error ? "block" : "none" }}
+                                        >
+                                            <span>Por favor llena los campos requeridos!</span>
+                                        </div>
+                                        {/* */}
+
+                                        <div className="fields">
+                                            <ul>
+                                                <li
+                                                    className={`input_wrapper ${active === "name" || Name ? "active" : ""
+                                                        }`}
+                                                >
+                                                    <input
+                                                        onFocus={() => setActive("name")}
+                                                        onBlur={() => setActive(null)}
+                                                        onChange={(e) => onChange(e)}
+                                                        value={Name}
+                                                        name="Name"
+                                                        id="name"
+                                                        type="text"
+                                                        placeholder="Nombre"
+                                                    />
+                                                </li>
+                                                <li
+                                                    className={`input_wrapper ${active === "email" || Mail ? "active" : ""
+                                                        }`}
+                                                >
+                                                    <input
+                                                        onFocus={() => setActive("email")}
+                                                        onBlur={() => setActive(null)}
+                                                        onChange={(e) => onChange(e)}
+                                                        value={Mail}
+                                                        name="Mail"
+                                                        id="email"
+                                                        type="email"
+                                                        placeholder="Correo"
+                                                    />
+                                                </li>
+                                                <li
+                                                    className={`last ${active === "message" || Message ? "active" : ""
+                                                        }`}
+                                                >
+                                                    <textarea
+                                                        onFocus={() => setActive("message")}
+                                                        onBlur={() => setActive(null)}
+                                                        name="Message"
+                                                        onChange={(e) => onChange(e)}
+                                                        value={Message}
+                                                        id="message"
+                                                        placeholder="Mensaje"
+                                                    />
+                                                </li>
+                                            </ul>
+                                            <div className="cavani_tm_button">
+                                                <input
+                                                    className='a'
+                                                    type="submit"
+                                                    id="send_message"
+                                                    value="Enviar"
+                                                />
+                                            </div>
+                                        </div>
+                                    </form>
+                                    {/* /Contact Form */}
+                                </div>
+                            </div>
+                            <div className="right">
+                                <div className="map_wrap">
+                                    <div className="map" id="ieatmaps">
+                                        <iframe
+                                            height={375}
+                                            style={{ width: "100%" }}
+                                            id="gmap_canvas"
+                                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d254508.5164107565!2d-74.2478938043006!3d4.648283717342738!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9bfd2da6cb29%3A0x239d635520a33914!2zQm9nb3TDoSwgQm9nb3Rh!5e0!3m2!1sen!2sco!4v1664584671893!5m2!1sen!2sco&output=embed"
+                                        />
+                                        <br />
+                                    </div>
+                                </div>
+                                {/* Get your API here https://www.embedgooglemap.net */}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {/* <!-- CONTACT --> */}
+        </>
+    )
+}
