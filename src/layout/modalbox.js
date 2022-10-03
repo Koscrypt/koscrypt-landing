@@ -2,7 +2,7 @@ import React from 'react'
 
 export default function Modalbox() {
     return (
-        <>
+        <div>
             {/* MODALBOX */}
             <div div className="cavani_tm_modalbox" >
                 <div className="box_inner">
@@ -15,7 +15,7 @@ export default function Modalbox() {
 
 
             {/* /MODALBOX */}
-        </>
+        </div>
 
     )
 }

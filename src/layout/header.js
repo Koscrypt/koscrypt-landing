@@ -4,7 +4,7 @@ import Link from 'next/link'
 export default function Header({handleOnClick, ActiveIndex}) {
 
     return (
-        <>
+        <div>
             {/* HEADER */}
             <div className="cavani_tm_header">
                 <div className="logo">
@@ -22,6 +22,6 @@ export default function Header({handleOnClick, ActiveIndex}) {
             </div>
             {/* /HEADER */}
 
-        </>
+        </div>
     )
 }

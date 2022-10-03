@@ -2,7 +2,7 @@ import React from 'react'
 
 export default function Footer() {
     return (
-        <>
+        <div>
             <footer>
                 {/* <!-- FOOTER --> */}
                 <div className="cavani_tm_footer">
@@ -21,6 +21,6 @@ export default function Footer() {
                 </div>
                 {/* <!-- /FOOTER --> */}
             </footer>
-        </>
+        </div>
     )
 }

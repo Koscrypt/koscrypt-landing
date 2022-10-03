@@ -4,7 +4,7 @@ import { ZoomTextAnimation } from "../AnimationText";
 
 export default function HomeDefault({ ActiveIndex, handleOnClick }) {
   return (
-    <>
+    <div>
       {/* <!-- HOME --> */}
       <div
         className={
@@ -30,6 +30,6 @@ export default function HomeDefault({ ActiveIndex, handleOnClick }) {
         </div>
       </div>
       {/* <!-- HOME --> */}
-    </>
+    </div>
   );
 }

@@ -103,7 +103,7 @@ export default function Service({ ActiveIndex }) {
         }
     ]
     return (
-        <>
+        <div>
             {/* <!-- NEWS --> */}
             <div className={ActiveIndex === 7 ? "cavani_tm_section active animated bounceIn" : "cavani_tm_section hidden animated"} id="news_">
             <div className="section_inner">
@@ -177,6 +177,6 @@ export default function Service({ ActiveIndex }) {
                     </div>
                 </Modal>
             )}
-        </>
+        </div>
     )
 }

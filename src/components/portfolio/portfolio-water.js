@@ -54,7 +54,7 @@ export default function PortfolioDefault({ ActiveIndex }) {
     ];
 
     return (
-        <>
+        <div>
             {/* <!-- PORTFOLIO --> */}
 
             <div className={ActiveIndex === 2 ? "cavani_tm_section active animated bounceIn" : "cavani_tm_section hidden animated"} id="portfolio_">
@@ -383,7 +383,7 @@ export default function PortfolioDefault({ ActiveIndex }) {
                 </div>
             </Modal>
 
-        </>
+        </div>
     )
 
 }

@@ -50,7 +50,6 @@ class AuthorWater extends React.Component {
           perturbance={0.01}
           interactive={true}
         >
-          {(methods) => <></>}
         </WaterWave>
       </div>
     );

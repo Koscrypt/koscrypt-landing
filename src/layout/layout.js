@@ -6,7 +6,7 @@ import MagicCursor from "./magic-cursor";
 
 export default function Layout({ children }) {
   return (
-    <>
+    <div>
       <Head>
 
         <meta name="description" content="Koscrypt:Tú pones las ideas, nosotros la tecnología " />
@@ -28,6 +28,6 @@ export default function Layout({ children }) {
         <MagicCursor />
       </div>
       <div className="cavani_fn_moving_box"></div>
-    </>
+    </div>
   );
 }

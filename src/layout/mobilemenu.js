@@ -6,7 +6,7 @@ export default function Mobilemenu({isToggled, handleOnClick}) {
     dataImage();
   });
     return (
-        <>
+        <div>
 
             {/* MOBILE MENU */}
             <div className={!isToggled ? "cavani_tm_mobile_menu" :  "cavani_tm_mobile_menu opened"} >
@@ -41,6 +41,6 @@ export default function Mobilemenu({isToggled, handleOnClick}) {
             {/* /MOBILE MENU */}
 
 
-        </>
+        </div>
     )
 }

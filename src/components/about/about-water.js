@@ -3,7 +3,7 @@ import Image from 'next/image'
 
 export default function AboutDefault({ ActiveIndex }) {
     return (
-        <>
+        <div>
             {/* <!-- ABOUT --> */}
             <div className={ActiveIndex === 1 ? "cavani_tm_section active animated bounceIn" : "cavani_tm_section active hidden animated bounceOut"} id="about_">
             <div className="section_inner">
@@ -168,6 +168,6 @@ export default function AboutDefault({ ActiveIndex }) {
                 </div>
             </div>
             {/* <!-- ABOUT --> */}
-        </>
+        </div>
     )
 }

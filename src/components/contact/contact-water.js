@@ -42,7 +42,7 @@ export default function ContactDefault({ ActiveIndex }) {
     };
 
     return (
-        <>
+        <div>
             {/* <!-- CONTACT --> */}
             <div className={ActiveIndex === 4 ? "cavani_tm_section active animated bounceIn" : "cavani_tm_section hidden animated"} id="contact_">
                 <div className="section_inner">
@@ -173,6 +173,6 @@ export default function ContactDefault({ ActiveIndex }) {
                 </div>
             </div>
             {/* <!-- CONTACT --> */}
-        </>
+        </div>
     )
 }

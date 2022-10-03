@@ -1,10 +1,10 @@
 import React, {useState} from 'react'
 
 export default function TopBar({toggleTrueFalse, isToggled}) {
-       
+
 
     return (
-        <>
+        <div>
             <div className="cavani_tm_topbar">
                 <div className="topbar_inner">
                     <div className="logo">
@@ -19,6 +19,6 @@ export default function TopBar({toggleTrueFalse, isToggled}) {
                     </div>
                 </div>
             </div>
-        </>
+        </div>
     )
 }

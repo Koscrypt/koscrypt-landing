@@ -39,7 +39,7 @@ export default function Home() {
     const toggleTrueFalse = () => setToggled(!isToggled);
 
     return (
-      <>
+      <div>
         <Layout>
 
           <Header handleOnClick={handleOnClick} ActiveIndex={ActiveIndex} />
@@ -66,6 +66,6 @@ export default function Home() {
           </div>
           {/* MAINPART */}
         </Layout>
-      </>
+      </div>
     );
 }
