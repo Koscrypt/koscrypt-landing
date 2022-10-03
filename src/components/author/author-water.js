@@ -13,8 +13,8 @@ export default function AuthorDefault() {
       <div className="author_image">
         <div
           className="main"
-          data-img-url="img/about/4.jpg"
-          style={{ backgroundImage: `url(img/about/4.jpg)` }}
+          data-img-url="img/about/5.png"
+          style={{ backgroundImage: `url(img/about/5.png)` }}
         ></div>
         <div className="particle_wrapper">
           <div id="particles-js" />

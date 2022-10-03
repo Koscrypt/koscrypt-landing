@@ -6,7 +6,6 @@ import ApiKey from '../../services/email'
 export default function ContactDefault({ ActiveIndex }) {
     const [trigger, setTrigger] = useState(false);
     useEffect(() => {
-        // dataImage();
         customCursor();
     });
 

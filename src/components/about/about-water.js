@@ -14,11 +14,11 @@ export default function AboutDefault({ ActiveIndex }) {
                             </div>
                             <div className="wrapper">
                                 <div className="left">
-                                    <p><strong>Apper S.A.S.</strong> nace como una compañía de tecnología enfocada a generar soluciones de tecnología de calidad con amplio valor agregado, pensando en el crecimiento y seguridad de las personas y compañías.</p>
+                                    <p><strong>Koscrypt S.A.S.</strong> nace como una compañía tecnologica enfocada a generar soluciones de tecnología de calidad con amplio valor agregado, pensando en el crecimiento y seguridad de las personas y compañías.</p>
                                 </div>
                                 <div className="right">
                                     <ul>
-                                        <li><span className="first">Mision:</span><span className="second">Ofrecer soluciones de tecnología de calidad implementando las últimas tecnologías, contribuyendo con la transformación digital e innovación de la sociedad y empresas.</span></li>
+                                        <li><span className="first">Mision:</span><span className="second">Ofrecer soluciones tecnologicas de calidad implementando las últimas tecnologías, contribuyendo con la transformación digital e innovación de la sociedad y empresas.</span></li>
                                         <li><span className="first">Vision:</span><span className="second">Nos proyectamos, como una importante compañía, valorada y reconocida en el mercado, por su calidad en el recurso humano, potencial innovador y casos de éxito en el ámbito de la transformación digital.</span></li>
                                     </ul>
                                 </div>
@@ -33,7 +33,7 @@ export default function AboutDefault({ ActiveIndex }) {
                                     <div className="list">
                                         <ul>
                                             <li>Continuidad de negocio</li>
-                                            <li>Seguridad informatica</li>
+                                            <li>Seguridad de la informacion</li>
                                             <li>Analisis de vulnerabilidades</li>
                                             <li>Arquitectura empresarial</li>
                                             <li>Computacion en la nube</li>
@@ -50,7 +50,6 @@ export default function AboutDefault({ ActiveIndex }) {
                                             <li>Software a la medida</li>
                                             <li>Desarrollo móvil</li>
                                             <li>Desarrollo web</li>
-                                            <li>Plataformas tecnológicas</li>
                                         </ul>
                                     </div>
                                 </div>
