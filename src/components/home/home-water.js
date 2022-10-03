@@ -16,7 +16,7 @@ export default function HomeDefault({ ActiveIndex, handleOnClick }) {
       >
         <div className="cavani_tm_home">
           <div className="content">
-            <h3 className="name">Apper</h3>
+            <h3 className="name">Koscrypt</h3>
             <span className="line"></span>
             <h3 className="job">
               <ZoomTextAnimation />
