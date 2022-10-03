@@ -61,7 +61,7 @@ export default function ContactDefault({ ActiveIndex }) {
                                 <li>
                                     <div className="list_inner">
                                         <i className="icon-mail-3"></i>
-                                        <span><a href="mailto:hello@apper.com">admin@koscrypt.com</a></span>
+                                        <span><a href="mailto:admin@koscrypt.com">admin@koscrypt.com</a></span>
                                     </div>
                                 </li>
                                 <li>
