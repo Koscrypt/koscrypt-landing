@@ -22,12 +22,6 @@ const AboutDefault = dynamic(
     ssr: false,
   }
 );
-const PortfolioDefault = dynamic(
-  () => import("../src/components/portfolio/portfolio-water"),
-  {
-    ssr: false,
-  }
-);
 
 export default function Home() {
     const [ActiveIndex, setActiveIndex] = useState(0);
@@ -41,7 +35,6 @@ export default function Home() {
     return (
       <div>
         <Layout>
-
           <Header handleOnClick={handleOnClick} ActiveIndex={ActiveIndex} />
           <LeftRightBar />
           <TopBar toggleTrueFalse={toggleTrueFalse} isToggled={isToggled} />
@@ -59,7 +52,6 @@ export default function Home() {
                 handleOnClick={handleOnClick}
               />
               <AboutDefault ActiveIndex={ActiveIndex} />
-              <PortfolioDefault Animation={"bounceIn "} ActiveIndex={ActiveIndex} />
               <Service ActiveIndex={ActiveIndex} />
               <ContactDefault ActiveIndex={ActiveIndex} />
             </div>
