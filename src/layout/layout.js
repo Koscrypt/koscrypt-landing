@@ -12,9 +12,8 @@ export default function Layout({ children }) {
         <meta name="description" content="Koscrypt:Tú pones las ideas, nosotros la tecnología " />
         <meta name="author" content="Koscrypt" />
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
-        <link rel="apple-touch-icon" sizes="180x180" href="../../public/logo.ico"/>
-	      <link rel="icon" type="image/png" sizes="32x32" href="../../public/logo.ico"/>
-	      <link rel="icon" type="image/png" sizes="16x16" href="../../public/logo.ico"/>
+	      <link rel="icon" type="image/png" href="/logo.ico"/>
+        <link rel="shortcut icon" href="/logo.ico" />
 
         <title>Koscrypt | I.T.</title>
 

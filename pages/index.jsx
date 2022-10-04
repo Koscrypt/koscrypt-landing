@@ -27,6 +27,7 @@ export default function Home() {
     const [ActiveIndex, setActiveIndex] = useState(0);
     const handleOnClick = (index) => {
       setActiveIndex(index); // remove the curly braces
+      setToggled(false)
     };
 
     const [isToggled, setToggled] = useState(false);
