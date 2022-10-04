@@ -13,7 +13,7 @@ export default function Mobilemenu({isToggled, handleOnClick}) {
                 <div className="inner">
                     <div className="wrapper">
                         <div className="avatar">
-                            <div className="image" data-img-url="img/about/1.png" />
+                            <div className="image" data-img-url="img/about/2.png" />
                         </div>
                         <div className="menu_list">
                             <ul className="transition_link">
