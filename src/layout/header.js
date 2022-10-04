@@ -1,14 +1,16 @@
 import React from 'react'
 import Link from 'next/link'
 
-export default function Header({handleOnClick, ActiveIndex}) {
+export default function Header({ handleOnClick, ActiveIndex }) {
 
     return (
         <div>
             {/* HEADER */}
             <div className="cavani_tm_header">
                 <div className="logo">
-                    <a href="#"><img src="img/logo/dark.png" alt="" /></a>
+                    {// eslint-disable-next-line @next/next/no-html-link-for-pages
+                        <a href="/"><img src="img/logo/dark.png" alt="" /></a>
+                    }
                 </div>
                 <div className="menu">
                     <ul className="transition_link">
