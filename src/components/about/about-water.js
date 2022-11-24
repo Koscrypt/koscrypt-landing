@@ -26,7 +26,7 @@ export default function AboutDefault({ ActiveIndex }) {
                         </div>
                         <div className="services">
                             <div className="wrapper">
-                                <div className="service_list">
+                              {/*  <div className="service_list">
                                     <div className="cavani_tm_title">
                                         <span>Consultorias</span>
                                     </div>
@@ -40,7 +40,7 @@ export default function AboutDefault({ ActiveIndex }) {
                                             <li>Alineacion marco trabajo COBIT</li>
                                         </ul>
                                     </div>
-                                </div>
+                                </div>*/}
                                 <div className="service_list">
                                     <div className="cavani_tm_title">
                                         <span>Desarollo</span>
@@ -61,30 +61,30 @@ export default function AboutDefault({ ActiveIndex }) {
                             </div>
                             <div className="list">
                                 <ul>
-                                    <li>
+                                   {/* <li>
                                         <div className="list_inner">
                                             <img src="img/partners/CEH.png" alt="" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/#get-certified"></a>
                                         </div>
-                                    </li>
-                                    <li>
+                                    </li>*/}
+                                   {/* <li>
                                         <div className="list_inner">
                                             <img src="img/partners/22301.png" alt="" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.quality.org/training/%E2%80%8B%E2%80%8Bbcms-auditor-lead-auditor-course"></a>
                                         </div>
-                                    </li>
-                                    <li>
+                                    </li>*/}
+                                    {/*<li>
                                         <div className="list_inner">
                                             <img src="img/partners/27000.png" alt="" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://colombia.bureauveritastraining.com/course-details.aspx?id=7KIA"></a>
                                         </div>
-                                    </li>
-                                    <li>
+                                    </li>*/}
+                                    {/*<li>
                                         <div className="list_inner">
                                             <img src="img/partners/togaf.png" alt="" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://publications.opengroup.org/standards/togaf/c182?_ga=2.79329684.1839708253.1664590923-810203998.1664590923"></a>
                                         </div>
-                                    </li>
+                                    </li>*/}
                                     <li>
                                         <div className="list_inner">
                                             <img src="img/partners/CCisc.png" alt="" />
@@ -99,10 +99,16 @@ export default function AboutDefault({ ActiveIndex }) {
                                     </li>
                                     <li>
                                         <div className="list_inner">
+                                            <img src="img/partners/Scrum Fund.png" alt="" />
+                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.scrumstudy.com/certification/scrum-developer-certification"></a>
+                                        </div>
+                                    </li>
+                                    {/*<li>
+                                        <div className="list_inner">
                                             <img src="img/partners/cobitfoundation.png" alt="" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.isaca.org/credentialing/cobit/cobit-foundation"></a>
                                         </div>
-                                    </li>
+                                    </li>*/}
                                 </ul>
                             </div>
                         </div>

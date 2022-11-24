@@ -1,6 +1,6 @@
 import { Fragment, useEffect, useState } from "react";
 
-const skills = ["Desarrollo de software", "Seguridad de la informacion", "Continuidad de negocio", "Transformación Digital"];
+const skills = ["Desarrollo de software", "Desarrollo en la nube", "Software a la medida", "Desarrollo seguro"];
 
 export const RotateTextAnimation = () => {
   const [text, setText] = useState(0);
