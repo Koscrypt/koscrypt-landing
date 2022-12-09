@@ -6,7 +6,7 @@ export default function AboutDefault({ ActiveIndex }) {
         <div>
             {/* <!-- ABOUT --> */}
             <div className={ActiveIndex === 1 ? "cavani_tm_section active animated bounceIn" : "cavani_tm_section active hidden animated bounceOut"} id="about_">
-            <div className="section_inner">
+                <div className="section_inner">
                     <div className="cavani_tm_about">
                         <div className="biography">
                             <div className="cavani_tm_title">
@@ -26,69 +26,76 @@ export default function AboutDefault({ ActiveIndex }) {
                         </div>
                         <div className="services">
                             <div className="wrapper">
-                              {/*  <div className="service_list">
+                                <div className="service_list">
                                     <div className="cavani_tm_title">
                                         <span>Consultorias</span>
                                     </div>
                                     <div className="list">
                                         <ul>
                                             <li>Continuidad de negocio</li>
-                                            <li>Seguridad de la informacion</li>
+                                            <li>Auditorias externas e internas</li>
                                             <li>Analisis de vulnerabilidades</li>
-                                            <li>Arquitectura empresarial</li>
-                                            <li>Computacion en la nube</li>
+                                            <li>Planes de formacion en seguridad</li>
                                             <li>Alineacion marco trabajo COBIT</li>
                                         </ul>
                                     </div>
-                                </div>*/}
+                                </div>
                                 <div className="service_list">
                                     <div className="cavani_tm_title">
-                                        <span>Desarollo</span>
+                                        <span>Servicios</span>
                                     </div>
                                     <div className="list">
                                         <ul>
+                                            <li>Desarrollo como servicio</li>
                                             <li>Software a la medida</li>
                                             <li>Desarrollo móvil</li>
                                             <li>Desarrollo web</li>
+                                            <li>Gestión de riesgos</li>
                                         </ul>
                                     </div>
                                 </div>
                             </div>
                         </div>
                         <div className="partners">
-                        <div className="cavani_tm_title">
+                            <div className="cavani_tm_title">
                                 <span>Certificaciones</span>
                             </div>
                             <div className="list">
                                 <ul>
-                                   {/* <li>
-                                        <div className="list_inner">
-                                            <img src="img/partners/CEH.png" alt="" />
-                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/#get-certified"></a>
-                                        </div>
-                                    </li>*/}
-                                   {/* <li>
-                                        <div className="list_inner">
-                                            <img src="img/partners/22301.png" alt="" />
-                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.quality.org/training/%E2%80%8B%E2%80%8Bbcms-auditor-lead-auditor-course"></a>
-                                        </div>
-                                    </li>*/}
-                                    {/*<li>
-                                        <div className="list_inner">
-                                            <img src="img/partners/27000.png" alt="" />
-                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://colombia.bureauveritastraining.com/course-details.aspx?id=7KIA"></a>
-                                        </div>
-                                    </li>*/}
-                                    {/*<li>
-                                        <div className="list_inner">
-                                            <img src="img/partners/togaf.png" alt="" />
-                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://publications.opengroup.org/standards/togaf/c182?_ga=2.79329684.1839708253.1664590923-810203998.1664590923"></a>
-                                        </div>
-                                    </li>*/}
                                     <li>
                                         <div className="list_inner">
                                             <img src="img/partners/CCisc.png" alt="" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.isc2.org/certified-in-cybersecurity"></a>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div className="list_inner">
+                                            <img src="img/partners/CEH.png" alt="" />
+                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/#get-certified"></a>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div className="list_inner">
+                                            <img src="img/partners/Scrum Fund.png" alt="" />
+                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.scrumstudy.com/certification/scrum-developer-certification"></a>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div className="list_inner">
+                                            <img src="img/partners/22301.png" alt="" />
+                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.quality.org/training/%E2%80%8B%E2%80%8Bbcms-auditor-lead-auditor-course"></a>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div className="list_inner">
+                                            <img src="img/partners/27000.png" alt="" />
+                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://colombia.bureauveritastraining.com/course-details.aspx?id=7KIA"></a>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div className="list_inner">
+                                            <img src="img/partners/togaf.png" alt="" />
+                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://publications.opengroup.org/standards/togaf/c182?_ga=2.79329684.1839708253.1664590923-810203998.1664590923"></a>
                                         </div>
                                     </li>
                                     <li>
@@ -99,16 +106,10 @@ export default function AboutDefault({ ActiveIndex }) {
                                     </li>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/Scrum Fund.png" alt="" />
-                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.scrumstudy.com/certification/scrum-developer-certification"></a>
-                                        </div>
-                                    </li>
-                                    {/*<li>
-                                        <div className="list_inner">
                                             <img src="img/partners/cobitfoundation.png" alt="" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.isaca.org/credentialing/cobit/cobit-foundation"></a>
                                         </div>
-                                    </li>*/}
+                                    </li>
                                 </ul>
                             </div>
                         </div>
@@ -120,8 +121,8 @@ export default function AboutDefault({ ActiveIndex }) {
                                 <ul>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/html5.png" alt="" />
-                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" ></a>
+                                            <img src="img/partners/Metaexploit.png" alt="" />
+                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.metasploit.com/" ></a>
                                         </div>
                                     </li>
                                     <li>

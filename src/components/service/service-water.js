@@ -12,49 +12,49 @@ export default function Service({ ActiveIndex }) {
     }
     const service = [
         {
-            img: "img/news/2.jpg",
+            img: "img/news/1.1.jpg",
             svg: <SVG_Custom2 />,
-            text: "Developing website involves creating your website, making it one of the most vital parts of your marketing",
-            title: "Software a la medida",
-            text1: "Cavani is a leading web design agency with an award-winning design team that creates innovative, effective websites that capture your brand, improve your conversion rates, and maximize your revenue to help grow your business and achieve your goals.",
-            text2: "In today's digital world, your website is the first interaction consumers have with your business. That's why almost 95 percent of a user's first impression relates to web design. It's also why web design services can have an immense impact on your company's bottom line.",
-            text3: "That's why more companies are not only reevaluating their website's design but also partnering with Kura, the web design agency that's driven more than $2.4 billion in revenue for its clients. With over 50 web design awards under our belt, we're confident we can design a custom website that drives sales for your unique business."
+            text: "Proponemos un modelo de trabajo ágil en el que el cliente sin necesidad de tener conocimientos de desarrollo puede acompañar la creación de su producto de software verificando que se ajuste realmente a sus necesidades, mientras nosotros garantizamos calidad y seguridad",
+            title: "Desarrollo como servicio",
+            text1: "De acuerdo a los requerimientos de realiza un estimado de tiempo, (ciclos de desarrollo).",
+            text2: "Al inicio de cada fase de desarrollo se realiza una reunión de planeación con el cliente en la que se estimarán las funcionalidades a desarrollar durante ese ciclo, y se les dará una prioridad y unos criterios de aceptación. En el día a día se tiene una reunión diaria para medir los avances en el producto del día anterior, a esta reunión puede asistir el cliente para escuchar los avances. ",
+            text3: "Al final del ciclo se hace una revisión general de las funcionalidades auditando calidad y seguridad ademas de criterios de aceptación. Las nuevas funcionalidades son desplegadas a entornos de prueba o producción de acuerdo a las necesidades del cliente , se inicia un nuevo ciclo."
         },
         {
-            img: "img/news/4.jpg",
+            img: "img/news/1.2.jpg",
             svg: <SVG_Custom4 />,
-            text: "Developing website involves creating your website, making it one of the most vital parts of your marketing",
-            title: "Desarrollo móvil",
-            text1: "Cavani is a leading web design agency with an award-winning design team that creates innovative, effective websites that capture your brand, improve your conversion rates, and maximize your revenue to help grow your business and achieve your goals.",
-            text2: "In today's digital world, your website is the first interaction consumers have with your business. That's why almost 95 percent of a user's first impression relates to web design. It's also why web design services can have an immense impact on your company's bottom line.",
-            text3: "That's why more companies are not only reevaluating their website's design but also partnering with Kura, the web design agency that's driven more than $2.4 billion in revenue for its clients. With over 50 web design awards under our belt, we're confident we can design a custom website that drives sales for your unique business."
+            text: "Tiene metas de prepararse para una certificación o una auditoría? lo acompañamos en la planeacion y las acciones necesarias para lograrlo",
+            title: "Auditorias externas e internas",
+            text1: "Contamos con personal ampliamente calificado con certificaciones internacionales y experiencia de más de 15 años en auditorías internas y externas para realizar las verificaciones de tercera parte que usted necesita para conseguir su meta de superar las auditorías que las entidades de vigilancia o sus clientes realizan.",
+            text2: "Haremos también el acompañamiento y verificación para el cierre de planes de mejora o acciones correctivas resultantes de las distintas auditorías.",
+            text3: ""
         },
         {
-            img: "img/news/6.jpg",
-            svg: <SVG_Custom6 />,
-            text: "Developing website involves creating your website, making it one of the most vital parts of your marketing",
-            title: "Desarrollo web",
-            text1: "Cavani is a leading web design agency with an award-winning design team that creates innovative, effective websites that capture your brand, improve your conversion rates, and maximize your revenue to help grow your business and achieve your goals.",
-            text2: "In today's digital world, your website is the first interaction consumers have with your business. That's why almost 95 percent of a user's first impression relates to web design. It's also why web design services can have an immense impact on your company's bottom line.",
-            text3: "That's why more companies are not only reevaluating their website's design but also partnering with Kura, the web design agency that's driven more than $2.4 billion in revenue for its clients. With over 50 web design awards under our belt, we're confident we can design a custom website that drives sales for your unique business."
+            img: "img/news/1.3.jpg",
+            svg: <SVG_Custom1 />,
+            text: "El desarrollo de software a la medida es una elaboración personalizada de acuerdo a las necesidades que tenga tu modelo de negocio, con el objetivo principal de automatizar procesos dentro de la compañía y elevar su productividad. ",
+            title: "Software a la medida",
+            text1: "La principal ventaja que tendrás en tu negocio con un software desarrollado a la medida es que se ajusta a tus necesidades específicas desde el inicio. Otras ventajas son mayor control sobre la solución a desarrollar, flexibilidad para incluir todos los procesos que requiera la empresa.",
+            text2: "La Seguridad es lo primero, por eso nuestro ciclo de desarrollo cumple con mejores prácticas de seguridad informática en cada una de sus fases, además contamos con practicas de auditoria interna de calidad diariamente.",
+            text3: ""
         },
         {
-            img: "img/news/6.jpg",
-            svg: <SVG_Custom6 />,
-            text: "Developing website involves creating your website, making it one of the most vital parts of your marketing",
-            title: "Plataformas tecnológicas",
-            text1: "Cavani is a leading web design agency with an award-winning design team that creates innovative, effective websites that capture your brand, improve your conversion rates, and maximize your revenue to help grow your business and achieve your goals.",
-            text2: "In today's digital world, your website is the first interaction consumers have with your business. That's why almost 95 percent of a user's first impression relates to web design. It's also why web design services can have an immense impact on your company's bottom line.",
-            text3: "That's why more companies are not only reevaluating their website's design but also partnering with Kura, the web design agency that's driven more than $2.4 billion in revenue for its clients. With over 50 web design awards under our belt, we're confident we can design a custom website that drives sales for your unique business."
+            img: "img/news/1.4.jpg",
+            svg: <SVG_Custom3 />,
+            text: "El análisis de vulnerabilidades es usado para aumentar la seguridad del entorno de trabajo evitando que se produzcan posibles ataques. Es utilizado para identificar vulnerabilidades en los sistemas tecnologicos.",
+            title: "Analisis de vulnerabilidades",
+            text1: "Contamos con personal ampliamente especializado y certificado para realizar análisis de vulnerabilidades técnicas, pruebas de Ethical Hacking y pentesting que le permitirán tener una idea del nivel de riesgo al que está expuesto su organización.",
+            text2: "Nuestros informes no se limitan a un simple reporte técnico, van más allá y analizan cómo en caso que un atacante logre la explotación de una o varias vulnerabilidades, se afectará el sistema y el proceso de negocio que éste soporta.",
+            text3: ""
         },
         {
-            img: "img/news/6.jpg",
+            img: "img/news/1.5.jpg",
             svg: <SVG_Custom6 />,
-            text: "Developing website involves creating your website, making it one of the most vital parts of your marketing",
-            title: "Computacion en la nube",
-            text1: "Cavani is a leading web design agency with an award-winning design team that creates innovative, effective websites that capture your brand, improve your conversion rates, and maximize your revenue to help grow your business and achieve your goals.",
-            text2: "In today's digital world, your website is the first interaction consumers have with your business. That's why almost 95 percent of a user's first impression relates to web design. It's also why web design services can have an immense impact on your company's bottom line.",
-            text3: "That's why more companies are not only reevaluating their website's design but also partnering with Kura, the web design agency that's driven more than $2.4 billion in revenue for its clients. With over 50 web design awards under our belt, we're confident we can design a custom website that drives sales for your unique business."
+            text: "La gestión de riesgos es un enfoque estructurado para manejar la incertidumbre relativa a una amenaza a través de una secuencia de actividades humanas que incluyen la identificación, el análisis y la evaluación de riesgo, para luego establecer las estrategias de su tratamiento utilizando recursos gerenciales.",
+            title: "Gestion de riesgos",
+            text1: "Brindamos a nuestros clientes gran experiencia en los procesos de identificación, análisis, evaluación y tratamiento de riesgos usando metodologías ampliamente reconocidas y comprobadas en cualquier sector entre las cuales podemos mencionar ISO 31000, Octave, NIST 800-30, ISO 27005 entre otras.",
+            text2: "Apoyamos a nuestros clientes a definir el contexto de su organización y los criterios de impacto al negocio con el fin de apoyar en la implementación de la metodología de riesgos que aporte al negocio y que apoye en la toma de decisiones.",
+            text3: " "
         }
     ]
     return (
