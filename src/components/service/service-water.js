@@ -14,7 +14,7 @@ export default function Service({ ActiveIndex }) {
         {
             img: "img/news/1.1.jpg",
             svg: <SVG_Custom2 />,
-            text: "Proponemos un modelo de trabajo ágil en el que el cliente sin necesidad de tener conocimientos de desarrollo puede acompañar la creación de su producto de software verificando que se ajuste realmente a sus necesidades, mientras nosotros garantizamos calidad y seguridad",
+            text: "Proponemos un modelo de trabajo ágil en el que el cliente sin necesidad de tener conocimientos de desarrollo puede acompañar la creación de su producto de software verificando que se ajuste realmente a sus necesidades, mientras nosotros garantizamos calidad y seguridad.",
             title: "Desarrollo como servicio",
             text1: "De acuerdo a los requerimientos de realiza un estimado de tiempo, (ciclos de desarrollo).",
             text2: "Al inicio de cada fase de desarrollo se realiza una reunión de planeación con el cliente en la que se estimarán las funcionalidades a desarrollar durante ese ciclo, y se les dará una prioridad y unos criterios de aceptación. En el día a día se tiene una reunión diaria para medir los avances en el producto del día anterior, a esta reunión puede asistir el cliente para escuchar los avances. ",
@@ -23,7 +23,7 @@ export default function Service({ ActiveIndex }) {
         {
             img: "img/news/1.2.jpg",
             svg: <SVG_Custom4 />,
-            text: "Tiene metas de prepararse para una certificación o una auditoría? lo acompañamos en la planeacion y las acciones necesarias para lograrlo",
+            text: "Tiene metas de prepararse para una certificación o una auditoría? lo acompañamos en la planeacion y las acciones necesarias para lograrlo.",
             title: "Auditorias externas e internas",
             text1: "Contamos con personal ampliamente calificado con certificaciones internacionales y experiencia de más de 15 años en auditorías internas y externas para realizar las verificaciones de tercera parte que usted necesita para conseguir su meta de superar las auditorías que las entidades de vigilancia o sus clientes realizan.",
             text2: "Haremos también el acompañamiento y verificación para el cierre de planes de mejora o acciones correctivas resultantes de las distintas auditorías.",
