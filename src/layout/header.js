@@ -9,7 +9,7 @@ export default function Header({ handleOnClick, ActiveIndex }) {
             <div className="cavani_tm_header">
                 <div className="logo">
                     {// eslint-disable-next-line @next/next/no-html-link-for-pages
-                        <a href="/"><img src="img/logo/dark.png" alt="" /></a>
+                        <a href="/"><img src="img/logo/dark.png" alt="Koscrypt" /></a>
                     }
                 </div>
                 <div className="menu">

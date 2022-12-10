@@ -64,49 +64,49 @@ export default function AboutDefault({ ActiveIndex }) {
                                 <ul>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/CCisc.png" alt="" />
+                                            <img src="img/partners/CCisc.png" alt="Certificado en ciberseguridad" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.isc2.org/certified-in-cybersecurity"></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/CEH.png" alt="" />
+                                            <img src="img/partners/CEH.png" alt="Certificado hacking etico" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/#get-certified"></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/Scrum Fund.png" alt="" />
+                                            <img src="img/partners/Scrum Fund.png" alt="Scrum desarrollador" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.scrumstudy.com/certification/scrum-developer-certification"></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/22301.png" alt="" />
+                                            <img src="img/partners/22301.png" alt="Auditor lider" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.quality.org/training/%E2%80%8B%E2%80%8Bbcms-auditor-lead-auditor-course"></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/27000.png" alt="" />
+                                            <img src="img/partners/27000.png" alt="Auditor 27000" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://colombia.bureauveritastraining.com/course-details.aspx?id=7KIA"></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/togaf.png" alt="" />
+                                            <img src="img/partners/togaf.png" alt="Implementador togaf" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://publications.opengroup.org/standards/togaf/c182?_ga=2.79329684.1839708253.1664590923-810203998.1664590923"></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/googleengineer.png" alt="" />
+                                            <img src="img/partners/googleengineer.png" alt="Ingeniero google nube" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://cloud.google.com/certification/cloud-engineer"></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/cobitfoundation.png" alt="" />
+                                            <img src="img/partners/cobitfoundation.png" alt="Implementador cobit" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.isaca.org/credentialing/cobit/cobit-foundation"></a>
                                         </div>
                                     </li>
@@ -121,49 +121,49 @@ export default function AboutDefault({ ActiveIndex }) {
                                 <ul>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/Metaexploit.png" alt="" />
+                                            <img src="img/partners/Metaexploit.png" alt="Metaexploir" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.metasploit.com/" ></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/react-native.png" alt="" />
+                                            <img src="img/partners/react-native.png" alt="React native" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://reactnative.dev/"></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/next.png" alt="" />
+                                            <img src="img/partners/next.png" alt="Next js" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://nextjs.org/"></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/Postgress.png" alt="" />
+                                            <img src="img/partners/Postgress.png" alt="Posgressql" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.postgresql.org/"></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/Node.png" alt="" />
+                                            <img src="img/partners/Node.png" alt="Node js" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://nodejs.org/"></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/typescript.png" alt="" />
+                                            <img src="img/partners/typescript.png" alt="Typescript" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.typescriptlang.org/"></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/angular.png" alt="" />
+                                            <img src="img/partners/angular.png" alt="Angular" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://angular.io/"></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div className="list_inner">
-                                            <img src="img/partners/mongodb.png" alt="" />
+                                            <img src="img/partners/mongodb.png" alt="Mongodb" />
                                             <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.mongodb.com/"></a>
                                         </div>
                                     </li>

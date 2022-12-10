@@ -75,7 +75,7 @@ export default function Service({ ActiveIndex }) {
                                             <h3 className="title" onClick={toggleModalFour}>{item.title}</h3>
                                             <p className="text">{item.text}</p>
                                             <a className="cavani_tm_full_link" href="#" onClick={() => setModalContent(item)} />
-                                            <img className="popup_service_image" src={item.img} alt="" />
+                                            <img className="popup_service_image" src={item.img} alt="Servicios de tecnologia" />
                                             <div className="service_hidden_details">
                                                 <div className="service_popup_informations">
                                                     <div className="descriptions">
@@ -114,7 +114,7 @@ export default function Service({ ActiveIndex }) {
                             <div className="description_wrap">
                                 <div className="service_popup_informations">
                                     <div className="image">
-                                        <img src="img/thumbs/4-2.jpg" alt="" />
+                                        <img src="img/thumbs/4-2.jpg" alt="Desarollo" />
                                         <div className="main" data-img-url="img/news/1.jpg" style={{ backgroundImage: `url(${modalContent.img})` }} />
                                     </div>
                                     <div className="details">
