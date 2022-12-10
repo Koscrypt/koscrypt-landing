@@ -9,6 +9,7 @@ import Mobilemenu from "../src/layout/mobilemenu";
 import Modalbox from "../src/layout/modalbox";
 import TopBar from "../src/layout/top-bar";
 import Service from "../src/components/service/service-water";
+import News from "../src/components/News/news-water";
 
 const AuthorDefault = dynamic(
   () => import("../src/components/author/author-water"),
@@ -54,6 +55,7 @@ export default function Home() {
               />
               <AboutDefault ActiveIndex={ActiveIndex} />
               <Service ActiveIndex={ActiveIndex} />
+              <News ActiveIndex={ActiveIndex} />
               <ContactDefault ActiveIndex={ActiveIndex} />
             </div>
           </div>
