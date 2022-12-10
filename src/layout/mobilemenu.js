@@ -19,6 +19,7 @@ export default function Mobilemenu({isToggled, handleOnClick}) {
                             <ul className="transition_link">
                                 <li onClick={() => handleOnClick(0)}><a >Inicio</a></li>
                                 <li onClick={() => handleOnClick(1)}><a >Nosotros</a></li>
+                                <li onClick={() => handleOnClick(3)}><a >Noticias</a></li>
                                 <li onClick={() => handleOnClick(7)}><a >Servicios</a></li>
                                 <li onClick={() => handleOnClick(4)}><a >Contacto</a></li>
                             </ul>
