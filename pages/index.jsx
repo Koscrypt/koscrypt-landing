@@ -9,7 +9,7 @@ import Mobilemenu from "../src/layout/mobilemenu";
 import Modalbox from "../src/layout/modalbox";
 import TopBar from "../src/layout/top-bar";
 import Service from "../src/components/service/service-water";
-import News from "../src/components/News/news-water";
+import News from "../src/components/news/news-water";
 
 const AuthorDefault = dynamic(
   () => import("../src/components/author/author-water"),
