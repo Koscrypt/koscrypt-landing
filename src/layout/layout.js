@@ -9,13 +9,15 @@ export default function Layout({ children }) {
     <div>
       <Head>
 
-        <meta name="description" content="Koscrypt:Tú pones las ideas, nosotros la tecnología " />
+
         <meta name="author" content="Koscrypt" />
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
 	      <link rel="icon" type="image/png" href="/logo.ico"/>
         <link rel="shortcut icon" href="/logo.ico" />
 
-        <title>Koscrypt | I.T.</title>
+        <title>Koscrypt: Desarrollo de software seguro como servicio.</title>
+        <meta name="title" content="Koscrypt: Desarrollo de software seguro como servicio." />
+        <meta name="description" content="Desarrollo de software enfocado en seguridad informatica y de acuerdo a tus necesidades. Conocenos!" />
 
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="true" />
