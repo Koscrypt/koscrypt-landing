@@ -72,7 +72,7 @@ export default function Service({ ActiveIndex }) {
                                     <li key={i}>
                                         <div className="list_inner" onClick={toggleModalFour}>
                                             {item.svg}
-                                            <h3 className="title" onClick={toggleModalFour}>{item.title}</h3>
+                                            <h2 className="title" onClick={toggleModalFour}>{item.title}</h2>
                                             <p className="text">{item.text}</p>
                                             <a className="cavani_tm_full_link" href="#" onClick={() => setModalContent(item)} />
                                             <img className="popup_service_image" src={item.img} alt="Servicios de tecnologia" />
