@@ -58,6 +58,33 @@ export default function AboutDefault({ ActiveIndex }) {
                         </div>
                         <div className="partners">
                             <div className="cavani_tm_title">
+                                <span>Socios estrategicos</span>
+                            </div>
+                            <div className="list">
+                                <ul>
+                                    <li>
+                                        <div className="list_inner">
+                                            <img src="img/partners/ResistanceLogo.png" alt="Certificado en ciberseguridad" />
+                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.resistance.com.co/"></a>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div className="list_inner">
+                                            <img src="img/partners/unirlogo.webp" alt="Certificado en ciberseguridad" />
+                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://www.unir.net/"></a>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div className="list_inner">
+                                            <img src="img/partners/NordVPN_Logo.png" alt="Certificado en ciberseguridad" />
+                                            <a className="cavani_tm_full_link" target="_blank" rel="noreferrer" href="https://nordvpn.com/es/special/?utm_medium=affiliate&utm_term&utm_content&utm_campaign=off15&utm_source=aff97245"></a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div className="partners">
+                            <div className="cavani_tm_title">
                                 <span>Certificaciones</span>
                             </div>
                             <div className="list">
