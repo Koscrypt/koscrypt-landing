@@ -14,46 +14,46 @@ export default function Service({ ActiveIndex }) {
         {
             img: "img/news/1.1.jpg",
             svg: <SVG_Custom2 />,
-            text: "Un modelo de trabajo ágil y guiado por IA en el que, sin necesidad de conocimientos técnicos, acompañas la construcción de tu producto, mientras nosotros garantizamos calidad y seguridad.",
+            text: "Tu producto digital, construido más rápido y seguro desde el primer día. Nuestro equipo trabaja guiado por IA y tú ves avances reales en cada ciclo, sin necesidad de saber programar.",
             title: "Desarrollo como servicio",
-            text1: "A partir de tus requerimientos estimamos el tiempo de desarrollo y lo organizamos en ciclos cortos. Usamos IA para acelerar el análisis de requerimientos, la escritura de código y las pruebas, siempre bajo el control de nuestro equipo.",
-            text2: "Al inicio de cada ciclo planeamos contigo las funcionalidades a construir, su prioridad y sus criterios de aceptación. Cada día revisamos los avances del equipo, y puedes acompañar estas reuniones cuando lo desees.",
-            text3: "Al cierre de cada ciclo revisamos las funcionalidades frente a los criterios de aceptación y auditamos su calidad y seguridad con revisiones de código guiadas por IA y validadas por nuestros desarrolladores. Luego las desplegamos en pruebas o producción, según lo necesites, e iniciamos el siguiente ciclo."
+            text1: "Convertimos tus requerimientos en un plan claro de entregas cortas, con tiempos estimados desde el inicio. La IA acelera el análisis, el código y las pruebas; nuestros desarrolladores toman cada decisión y responden por la calidad.",
+            text2: "En cada ciclo defines con nosotros qué se construye primero y cómo se aprueba. Puedes seguir el avance día a día, así que nunca pierdes el control de tu inversión.",
+            text3: "Antes de cada entrega, revisamos el código con herramientas de IA y lo validamos manualmente para que llegue a producción sin fallas de seguridad. Tú decides cuándo y dónde se despliega."
         },
         {
             img: "img/news/1.2.jpg",
             svg: <SVG_Custom4 />,
-            text: "¿Te preparas para una certificación o una auditoría? Te acompañamos con un proceso guiado por IA que agiliza la revisión de evidencias y la planeación de las acciones necesarias.",
+            text: "Llega a tu certificación o auditoría con todo en orden. Con IA revisamos tus evidencias en menos tiempo y te decimos qué corregir antes de que lo encuentre el auditor.",
             title: "Auditorías externas e internas",
-            text1: "Nuestro equipo cuenta con certificaciones internacionales y más de 15 años de experiencia en auditorías internas y externas. Realizamos las verificaciones de tercera parte que necesitas para superar las auditorías de entes de control o de tus clientes.",
-            text2: "Usamos IA para analizar documentación, políticas y evidencias en menos tiempo y detectar brechas frente a la norma. Cada hallazgo es revisado por nuestros auditores antes de llegar a tu informe.",
-            text3: "También te acompañamos en la verificación y el cierre de los planes de mejora y las acciones correctivas que resulten de cada auditoría."
+            text1: "Contamos con más de 15 años de experiencia y certificaciones internacionales en auditoría. Hacemos las verificaciones de tercera parte que necesitas para superar las revisiones de entes de control y de tus clientes.",
+            text2: "Usamos IA para revisar documentación, políticas y evidencias frente a la norma y encontrar brechas que a simple vista pasan inadvertidas. Nuestros auditores confirman cada hallazgo, así que solo recibes lo que de verdad importa.",
+            text3: "Y no te dejamos solo después del informe: te acompañamos hasta cerrar cada plan de mejora y acción correctiva."
         },
         {
             img: "img/news/1.3.jpg",
             svg: <SVG_Custom1 />,
-            text: "Software diseñado para tu modelo de negocio y construido con un ciclo de desarrollo guiado por IA, que automatiza procesos y eleva la productividad de tu empresa.",
+            text: "Software hecho a la medida de tu negocio para automatizar procesos y ganar productividad, desarrollado con IA y con la seguridad integrada desde el diseño.",
             title: "Software a la medida",
-            text1: "Un software a la medida se ajusta a tus necesidades desde el inicio. Además, te da mayor control sobre la solución y la flexibilidad de incluir todos los procesos que tu empresa requiere.",
-            text2: "La seguridad es lo primero: aplicamos buenas prácticas de seguridad en cada fase del desarrollo, usamos IA para revisar el código y detectar fallas a tiempo, y nuestro equipo audita la calidad a diario.",
+            text1: "Deja de adaptar tu empresa a herramientas genéricas. Construimos la solución alrededor de tus procesos, con control total sobre lo que se desarrolla y la flexibilidad de crecer cuando lo necesites.",
+            text2: "La seguridad no es un añadido al final: aplicamos buenas prácticas en cada fase, la IA revisa el código para detectar fallas a tiempo y nuestro equipo audita la calidad todos los días.",
             text3: ""
         },
         {
             img: "img/news/1.4.jpg",
             svg: <SVG_Custom3 />,
-            text: "Identificamos las vulnerabilidades de tus sistemas antes que un atacante, con análisis guiados por IA y la experiencia de especialistas certificados.",
+            text: "Encuentra tus vulnerabilidades antes que un atacante. Pruebas guiadas por IA que cubren más en menos tiempo, con cada hallazgo confirmado por especialistas certificados.",
             title: "Análisis de vulnerabilidades",
-            text1: "Nuestro equipo especializado y certificado realiza análisis de vulnerabilidades técnicas, pruebas de hacking ético y pentesting guiados por IA, que cubren más superficie de ataque en menos tiempo y te muestran el nivel de riesgo real al que está expuesta tu organización.",
-            text2: "Nuestros informes van más allá del reporte técnico: explican cómo afectaría al sistema y al proceso de negocio que soporta la explotación de cada vulnerabilidad, y priorizan qué corregir primero.",
-            text3: "Cada hallazgo identificado con IA es verificado por nuestros especialistas antes de llegar a tu informe."
+            text1: "Hacemos análisis de vulnerabilidades, hacking ético y pentesting guiados por IA. Así cubrimos más superficie de ataque en menos tiempo y te mostramos el riesgo real al que está expuesta tu organización.",
+            text2: "La IA acelera el trabajo; nuestros especialistas comprueban cada hallazgo. Sin falsos positivos que te hagan perder tiempo, solo riesgos reales y explotables.",
+            text3: "Nuestros informes hablan el idioma de tu negocio: explican qué podría pasar si alguien explota cada vulnerabilidad y te dicen qué corregir primero."
         },
         {
             img: "img/news/1.5.jpg",
             svg: <SVG_Custom6 />,
-            text: "Un enfoque estructurado y guiado por IA para identificar, analizar, evaluar y tratar los riesgos que amenazan tu negocio.",
+            text: "Decide con datos, no con suposiciones. Con IA identificamos y priorizamos los riesgos que más pueden afectar a tu negocio, para que inviertas en seguridad donde realmente importa.",
             title: "Gestión de riesgos",
-            text1: "Aplicamos metodologías reconocidas y probadas en cualquier sector, como ISO 31000, ISO/IEC 27005, NIST SP 800-30 y OCTAVE.",
-            text2: "Usamos IA para procesar la información de activos, amenazas e incidentes y priorizar los riesgos según su impacto. Además, te ayudamos a definir el contexto de tu organización y los criterios de impacto al negocio para respaldar la toma de decisiones.",
+            text1: "Trabajamos con metodologías reconocidas en todos los sectores, como ISO 31000, ISO/IEC 27005, NIST SP 800-30 y OCTAVE.",
+            text2: "La IA procesa la información de tus activos, amenazas e incidentes para ordenar los riesgos según su impacto. Con nuestro equipo defines el contexto y los criterios de tu organización, y obtienes un plan de tratamiento claro para la gerencia.",
             text3: ""
         }
     ]

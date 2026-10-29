@@ -14,12 +14,12 @@ export default function AboutDefault({ ActiveIndex }) {
                             </div>
                             <div className="wrapper">
                                 <div className="left">
-                                    <p><strong>Koscrypt S.A.S.</strong> es una compañía de ciberseguridad y desarrollo de software. Protegemos a personas y empresas en la era de la inteligencia artificial: aseguramos los sistemas de IA que adoptan y usamos la IA para detectar y corregir riesgos más rápido, siempre con la validación de expertos certificados.</p>
+                                    <p><strong>Koscrypt S.A.S.</strong> es una compañía colombiana de ciberseguridad y desarrollo de software. Los atacantes ya usan inteligencia artificial; nosotros también, para protegerte. Hacemos ciberseguridad orientada a IA y guiada por IA: aseguramos las herramientas de IA que tu empresa adopta y usamos la IA para encontrar y corregir riesgos más rápido. Y cada resultado lo valida un experto certificado, porque la IA acelera el trabajo, pero la responsabilidad es nuestra.</p>
                                 </div>
                                 <div className="right">
                                     <ul>
-                                        <li><span className="first">Misión:</span><span className="second">Ofrecer ciberseguridad y soluciones tecnológicas de calidad, orientadas a la IA y guiadas por IA, que impulsen la transformación digital de las empresas sin comprometer su seguridad.</span></li>
-                                        <li><span className="first">Visión:</span><span className="second">Ser una compañía referente en ciberseguridad para la era de la inteligencia artificial, reconocida por la calidad de su equipo, su capacidad de innovación y sus casos de éxito.</span></li>
+                                        <li><span className="first">Misión:</span><span className="second">Que las empresas crezcan con inteligencia artificial sin poner en riesgo su información, con ciberseguridad y software de calidad, orientados a la IA y guiados por IA.</span></li>
+                                        <li><span className="first">Visión:</span><span className="second">Ser el aliado de confianza en ciberseguridad para la era de la inteligencia artificial, reconocido por la calidad de su equipo, su capacidad de innovación y los resultados de sus clientes.</span></li>
                                     </ul>
                                 </div>
                             </div>

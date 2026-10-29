@@ -22,7 +22,7 @@ export default function Layout({ children }) {
 
         <title>Koscrypt: Ciberseguridad orientada a IA y guiada por IA</title>
         <meta name="title" content="Koscrypt: Ciberseguridad orientada a IA y guiada por IA" />
-        <meta name="description" content="Ciberseguridad para la era de la IA: protegemos tus sistemas de inteligencia artificial, usamos IA para detectar vulnerabilidades más rápido y desarrollamos software seguro a la medida. ¡Conócenos!" />
+        <meta name="description" content="Encuentra y corrige tus riesgos de seguridad antes que los atacantes. Pentesting, auditorías y software seguro guiados por IA y validados por expertos certificados. Habla con nosotros." />
         <meta name="robots" content="index, follow" />
 
       </Head>
