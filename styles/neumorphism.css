@@ -1,0 +1,392 @@
+/* Soft UI (neumorphism) layer on top of the base theme. */
+
+:root {
+  --nm-bg: #e4e9f0;
+  --nm-light: #ffffff;
+  --nm-shadow: #b8c2d3;
+  --nm-ink: #1e2229;
+  --nm-text: #5a6375;
+  --nm-muted: #8a93a6;
+
+  --nm-raised: 8px 8px 18px var(--nm-shadow), -8px -8px 18px var(--nm-light);
+  --nm-raised-sm: 4px 4px 10px var(--nm-shadow), -4px -4px 10px var(--nm-light);
+  --nm-inset: inset 5px 5px 10px var(--nm-shadow), inset -5px -5px 10px var(--nm-light);
+  --nm-inset-sm: inset 3px 3px 6px var(--nm-shadow), inset -3px -3px 6px var(--nm-light);
+
+  --nm-radius-shell: 32px;
+  --nm-radius-card: 20px;
+  --nm-radius-field: 14px;
+  --nm-gap: 22px;
+}
+
+body {
+  background-color: var(--nm-bg);
+  color: var(--nm-text);
+  scrollbar-color: var(--nm-muted) var(--nm-bg);
+}
+.cavani_tm_section {
+  scrollbar-width: none;
+}
+
+/* Preloader: split curtain in the page background with an ink line */
+#preloader:before,
+#preloader:after {
+  background-color: var(--nm-bg);
+}
+.loader_line:before {
+  background-color: var(--nm-ink);
+}
+.loader_line:after {
+  background-color: var(--nm-muted);
+}
+
+/* The logo PNG has a white background; let it sit on the grey */
+.cavani_tm_header .logo img,
+.cavani_tm_topbar .logo img,
+.cavani_tm_mobile_menu .logo img {
+  mix-blend-mode: multiply;
+}
+
+/* Frame: header, side borders, footer and top bar blend into the background */
+.cavani_tm_header,
+.cavani_tm_footer,
+.cavani_tm_left_border,
+.cavani_tm_right_border,
+.cavani_tm_topbar,
+.cavani_tm_mobile_menu {
+  background-color: var(--nm-bg);
+}
+
+.cavani_tm_header .menu ul li {
+  margin-left: 8px;
+}
+.cavani_tm_header .menu ul li a {
+  line-height: 42px;
+  padding: 0 22px;
+  border-radius: 999px;
+  color: var(--nm-text);
+  transition: box-shadow 0.25s ease, color 0.25s ease;
+}
+.cavani_tm_header .menu ul li a:hover {
+  color: var(--nm-ink);
+  box-shadow: var(--nm-raised-sm);
+}
+.cavani_tm_header .menu ul li a:after {
+  display: none;
+}
+.cavani_tm_header .menu ul li a.active,
+.cavani_tm_header .menu ul li a.active:hover {
+  background: transparent;
+  color: var(--nm-ink);
+  box-shadow: var(--nm-inset-sm);
+}
+
+/* Main shell: image panel and content panel as two raised surfaces */
+.cavani_tm_mainpart .author_image {
+  top: var(--nm-gap);
+  bottom: var(--nm-gap);
+  left: var(--nm-gap);
+  width: calc(38% - var(--nm-gap) * 1.5);
+  border-radius: var(--nm-radius-shell);
+  padding: 14px;
+  background-color: var(--nm-bg);
+  box-shadow: var(--nm-raised);
+}
+.cavani_tm_mainpart .author_image .main {
+  top: 14px;
+  bottom: 14px;
+  left: 14px;
+  right: 14px;
+  border-radius: calc(var(--nm-radius-shell) - 10px);
+}
+.cavani_tm_mainpart .author_image .particle_wrapper {
+  border-radius: calc(var(--nm-radius-shell) - 10px);
+  overflow: hidden;
+}
+.cavani_tm_mainpart .main_content {
+  top: var(--nm-gap);
+  bottom: var(--nm-gap);
+  right: var(--nm-gap);
+  width: calc(62% - var(--nm-gap) * 1.5);
+  border-radius: var(--nm-radius-shell);
+  background-color: var(--nm-bg);
+  box-shadow: var(--nm-raised);
+  overflow: hidden;
+}
+.cavani_tm_section .section_inner:before {
+  display: none;
+}
+
+.cavani_tm_section .section_inner {
+  padding: 56px 48px 0;
+}
+
+/* Section titles: sentence case, no hairline rule */
+.cavani_tm_title span {
+  color: var(--nm-ink);
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.cavani_tm_title span:after {
+  display: none;
+}
+
+/* Hero */
+.cavani_tm_home .name,
+.cavani_tm_home .job,
+.cavani_tm_home .job b {
+  color: var(--nm-ink);
+}
+.cavani_tm_home .line {
+  height: 6px;
+  width: 64px;
+  border-radius: 999px;
+  background-color: var(--nm-ink);
+}
+
+/* Buttons: the only solid ink surface on the page */
+.cavani_tm_button .a,
+.cavani_tm_button a {
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--nm-ink);
+  color: #fff;
+  box-shadow: 6px 6px 14px var(--nm-shadow), -6px -6px 14px var(--nm-light);
+  transition: box-shadow 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+.cavani_tm_button .a:hover,
+.cavani_tm_button a:hover {
+  background-color: var(--nm-bg);
+  color: var(--nm-ink);
+  box-shadow: var(--nm-raised-sm);
+}
+.cavani_tm_button .a:active,
+.cavani_tm_button a:active {
+  box-shadow: var(--nm-inset-sm);
+}
+
+/* Service cards: raised tiles that press in on hover */
+.cavani_tm_service .service_list ul li .list_inner {
+  border: 0;
+  border-radius: var(--nm-radius-card);
+  background-color: var(--nm-bg);
+  box-shadow: var(--nm-raised);
+  transition: box-shadow 0.25s ease;
+}
+.cavani_tm_service .service_list ul li .list_inner:hover {
+  background-color: var(--nm-bg);
+  box-shadow: var(--nm-inset);
+}
+.cavani_tm_service .service_list ul li .svg {
+  width: 84px;
+  height: 84px;
+  padding: 22px;
+  border-radius: 50%;
+  color: var(--nm-ink);
+  background-color: var(--nm-bg);
+  box-shadow: var(--nm-raised-sm);
+}
+.cavani_tm_service .service_list ul li .list_inner:hover .svg,
+.cavani_tm_service .service_list ul li .list_inner:hover .title {
+  color: var(--nm-ink);
+}
+.cavani_tm_service .service_list ul li .list_inner:hover .text {
+  color: var(--nm-text);
+}
+.cavani_tm_service .service_list ul li .title {
+  color: var(--nm-ink);
+}
+
+/* About: partner and certification logos as raised tiles */
+.cavani_tm_about .partners .list {
+  margin-top: 32px;
+  border: 0;
+  overflow: visible;
+}
+.cavani_tm_about .partners .list ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  float: none;
+  min-width: 0;
+  margin: 0;
+  padding: 0 0 8px;
+}
+.cavani_tm_about .partners .list ul li {
+  float: none;
+  width: auto;
+  height: 110px;
+  margin: 0;
+  border: 0;
+  line-height: normal;
+  overflow: visible;
+}
+.cavani_tm_about .partners .list ul li .list_inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  border-radius: 16px;
+  background-color: var(--nm-bg);
+  box-shadow: var(--nm-raised-sm);
+  opacity: 0.75;
+  transition: opacity 0.25s ease, box-shadow 0.25s ease;
+}
+.cavani_tm_about .partners .list ul li .list_inner:hover {
+  opacity: 1;
+  box-shadow: var(--nm-inset-sm);
+}
+
+/* News: thumbnail and headline side by side */
+.cavani_tm_news .news_list {
+  margin-top: 32px;
+}
+.cavani_tm_news .news_list > ul > li {
+  padding: 0 0 24px;
+}
+.cavani_tm_news .news_list > ul > li .list_inner {
+  gap: 24px;
+  padding: 18px;
+  border-radius: var(--nm-radius-card);
+  background-color: var(--nm-bg);
+  box-shadow: var(--nm-raised);
+  transition: box-shadow 0.25s ease;
+}
+.cavani_tm_news .news_list > ul > li .list_inner:hover {
+  box-shadow: var(--nm-inset);
+}
+.cavani_tm_news .news_list > ul > li .image {
+  position: relative;
+  flex: 0 0 180px;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.cavani_tm_news .news_list > ul > li .image img {
+  display: block;
+  width: 100%;
+  opacity: 0;
+}
+.cavani_tm_news .news_list > ul > li .image .main {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+.cavani_tm_news .news_list > ul > li .list_inner .details {
+  margin: 0;
+  padding: 0;
+  max-width: none;
+}
+.cavani_tm_news .news_list > ul > li .list_inner .details:before {
+  display: none;
+}
+.cavani_tm_news .news_list .category {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--nm-text);
+  margin: 0;
+}
+.cavani_tm_news .news_list .date {
+  font-size: 13px;
+  color: var(--nm-muted);
+}
+.cavani_tm_news .news_list .title h1 {
+  margin-top: 6px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.cavani_tm_news .news_list .title h1 a {
+  color: var(--nm-ink);
+  text-decoration: none;
+}
+.cavani_tm_news .news_hidden_details {
+  display: none;
+}
+
+/* Contact */
+.cavani_tm_contact .short_info ul li .list_inner {
+  border: 0;
+  border-radius: var(--nm-radius-card);
+  background-color: var(--nm-bg);
+  box-shadow: var(--nm-raised-sm);
+}
+.cavani_tm_contact .form .fields ul li input,
+.cavani_tm_contact .form .fields .last textarea {
+  border: 0;
+  border-radius: var(--nm-radius-field);
+  padding: 14px 18px;
+  background-color: var(--nm-bg);
+  color: var(--nm-ink);
+  box-shadow: var(--nm-inset-sm);
+}
+.cavani_tm_contact .form .fields ul li input:focus,
+.cavani_tm_contact .form .fields .last textarea:focus {
+  border: 0;
+  box-shadow: var(--nm-inset), 0 0 0 2px var(--nm-ink);
+}
+.cavani_tm_contact .free_assessment {
+  border-radius: var(--nm-radius-card);
+  background-color: var(--nm-ink);
+  box-shadow: var(--nm-raised);
+}
+
+/* Service and news detail modal */
+.cavani_tm_modalbox .box_inner {
+  border-radius: var(--nm-radius-shell);
+  background-color: var(--nm-bg);
+  overflow: hidden;
+}
+
+/* Keyboard focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--nm-ink);
+  outline-offset: 3px;
+}
+
+@media (max-width: 1040px) {
+  .cavani_tm_mainpart .main_content {
+    top: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .cavani_tm_about .partners .list ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .cavani_tm_news .news_list > ul > li .list_inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .cavani_tm_news .news_list > ul > li .image {
+    flex-basis: auto;
+  }
+  .cavani_tm_section .section_inner {
+    padding: 40px 20px 0;
+  }
+  .cavani_tm_service .service_list ul li .list_inner,
+  .cavani_tm_news .news_list > ul > li .list_inner {
+    box-shadow: var(--nm-raised-sm);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cavani_tm_header .menu ul li a,
+  .cavani_tm_button .a,
+  .cavani_tm_button a,
+  .cavani_tm_service .service_list ul li .list_inner,
+  .cavani_tm_about .partners .list ul li .list_inner {
+    transition: none;
+  }
+}

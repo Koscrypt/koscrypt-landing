@@ -3,6 +3,7 @@ import "../public/css/plugins.css";
 // import "../public/css/style-update.css";
 import "../public/css/style.css";
 import "../styles/globals.css";
+import "../styles/neumorphism.css";
 
 import type { AppProps } from 'next/app'
 
