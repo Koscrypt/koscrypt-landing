@@ -34,7 +34,7 @@ export default function Mobilemenu({isToggled, handleOnClick}) {
                             </ul>
                         </div>
                         <div className="copyright">
-                            <p>Copyright © 2019</p>
+                            <p>Copyright © {new Date().getFullYear()} Koscrypt S.A.S.</p>
                         </div>
                     </div>
                 </div>

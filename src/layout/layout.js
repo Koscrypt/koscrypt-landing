@@ -20,9 +20,9 @@ export default function Layout({ children }) {
         <link rel="icon" type="image/png" href="/logo.ico" />
         <link rel="shortcut icon" href="/logo.ico" />
 
-        <title>Koscrypt: Desarrollo de software seguro como servicio.</title>
-        <meta name="title" content="Koscrypt: Desarrollo de software seguro como servicio." />
-        <meta name="description" content="Desarrollo de software enfocado en seguridad informatica y de acuerdo a tus necesidades. Conocenos!" />
+        <title>Koscrypt: Ciberseguridad orientada a IA y guiada por IA</title>
+        <meta name="title" content="Koscrypt: Ciberseguridad orientada a IA y guiada por IA" />
+        <meta name="description" content="Ciberseguridad para la era de la IA: protegemos tus sistemas de inteligencia artificial, usamos IA para detectar vulnerabilidades más rápido y desarrollamos software seguro a la medida. ¡Conócenos!" />
         <meta name="robots" content="index, follow" />
 
       </Head>

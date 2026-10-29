@@ -47,14 +47,14 @@ export default function ContactDefault({ ActiveIndex }) {
                 <div className="section_inner">
                     <div className="cavani_tm_contact">
                         <div className="cavani_tm_title">
-                            <span>Contactanos</span>
+                            <span>Contáctanos</span>
                         </div>
                         <div className="short_info">
                             <ul>
                                 <li>
                                     <div className="list_inner">
                                         <i className="icon-location"></i>
-                                        <span>Bogota, Colombia</span>
+                                        <span>Bogotá, Colombia</span>
                                     </div>
                                 </li>
                                 <li>
@@ -89,7 +89,7 @@ export default function ContactDefault({ ActiveIndex }) {
                                             className="empty_notice"
                                             style={{ display: error ? "block" : "none" }}
                                         >
-                                            <span>Por favor llena los campos requeridos!</span>
+                                            <span>¡Por favor llena los campos requeridos!</span>
                                         </div>
                                         {/* */}
 

@@ -7,7 +7,7 @@ export default function Footer() {
                 {/* <!-- FOOTER --> */}
                 <div className="cavani_tm_footer">
                     <div className="copyright">
-                        <p>Copyright &copy; 2019</p>
+                        <p>Copyright &copy; {new Date().getFullYear()} Koscrypt S.A.S.</p>
                     </div>
                     <div className="social">
                         <ul>

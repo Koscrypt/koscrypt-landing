@@ -38,7 +38,7 @@ export default function NewsDefault({ ActiveIndex }) {
                 <div className="section_inner">
                     <div className="cavani_tm_news">
                         <div className="cavani_tm_title">
-                            <span>Ultimas noticias</span>
+                            <span>Últimas noticias</span>
                         </div>
                         <div className="news_list">
                             <ul>

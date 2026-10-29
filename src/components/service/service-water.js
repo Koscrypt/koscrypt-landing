@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import { dataImage } from '../../plugin/plugin'
 import Modal from 'react-modal';
-import { SVG_Custom1, SVG_Custom2, SVG_Custom3, SVG_Custom4, SVG_Custom5, SVG_Custom6 } from '../../plugin/svg';
+import { SVG_AiChip, SVG_Custom1, SVG_Custom2, SVG_Custom3, SVG_Custom4, SVG_Custom6 } from '../../plugin/svg';
 export default function Service({ ActiveIndex }) {
 
     const [isOpen7, setIsOpen7] = useState(false);
@@ -12,49 +12,58 @@ export default function Service({ ActiveIndex }) {
     }
     const service = [
         {
+            img: "img/news/1.4.jpg",
+            svg: <SVG_AiChip />,
+            text: "Protegemos los sistemas de inteligencia artificial de tu empresa y usamos la IA para encontrar y corregir vulnerabilidades más rápido, siempre con la validación de expertos certificados.",
+            title: "Ciberseguridad con IA",
+            text1: "Seguridad orientada a la IA: evaluamos asistentes, agentes y modelos de lenguaje frente a riesgos como la inyección de prompts, la fuga de datos sensibles, el uso indebido de herramientas y la manipulación de modelos. Te ayudamos a gobernar el uso de la IA con marcos como el OWASP Top 10 para aplicaciones LLM, NIST AI RMF e ISO/IEC 42001.",
+            text2: "Seguridad guiada por IA: incorporamos inteligencia artificial en nuestros análisis de vulnerabilidades, revisiones de código y pruebas de penetración para cubrir más superficie de ataque en menos tiempo y priorizar los hallazgos según su impacto real en el negocio.",
+            text3: "La IA acelera el trabajo, pero no reemplaza el criterio humano: cada hallazgo es verificado por nuestro equipo antes de llegar a tu informe, para que recibas resultados confiables y accionables."
+        },
+        {
             img: "img/news/1.1.jpg",
             svg: <SVG_Custom2 />,
-            text: "Proponemos un modelo de trabajo ágil en el que el cliente sin necesidad de tener conocimientos de desarrollo puede acompañar la creación de su producto de software verificando que se ajuste realmente a sus necesidades, mientras nosotros garantizamos calidad y seguridad.",
+            text: "Un modelo de trabajo ágil en el que, sin necesidad de conocimientos técnicos, acompañas la construcción de tu producto y verificas que responda a tus necesidades, mientras nosotros garantizamos calidad y seguridad.",
             title: "Desarrollo como servicio",
-            text1: "De acuerdo a los requerimientos de realiza un estimado de tiempo, (ciclos de desarrollo).",
-            text2: "Al inicio de cada fase de desarrollo se realiza una reunión de planeación con el cliente en la que se estimarán las funcionalidades a desarrollar durante ese ciclo, y se les dará una prioridad y unos criterios de aceptación. En el día a día se tiene una reunión diaria para medir los avances en el producto del día anterior, a esta reunión puede asistir el cliente para escuchar los avances. ",
-            text3: "Al final del ciclo se hace una revisión general de las funcionalidades auditando calidad y seguridad ademas de criterios de aceptación. Las nuevas funcionalidades son desplegadas a entornos de prueba o producción de acuerdo a las necesidades del cliente , se inicia un nuevo ciclo."
+            text1: "A partir de tus requerimientos estimamos el tiempo de desarrollo y lo organizamos en ciclos cortos.",
+            text2: "Al inicio de cada ciclo planeamos contigo las funcionalidades a construir, su prioridad y sus criterios de aceptación. Cada día revisamos los avances del equipo, y puedes acompañar estas reuniones cuando lo desees.",
+            text3: "Al cierre de cada ciclo revisamos las funcionalidades frente a los criterios de aceptación y auditamos su calidad y seguridad, con apoyo de herramientas de IA para revisar el código. Luego las desplegamos en pruebas o producción, según lo necesites, e iniciamos el siguiente ciclo."
         },
         {
             img: "img/news/1.2.jpg",
             svg: <SVG_Custom4 />,
-            text: "Tiene metas de prepararse para una certificación o una auditoría? lo acompañamos en la planeacion y las acciones necesarias para lograrlo.",
-            title: "Auditorias externas e internas",
-            text1: "Contamos con personal ampliamente calificado con certificaciones internacionales y experiencia de más de 15 años en auditorías internas y externas para realizar las verificaciones de tercera parte que usted necesita para conseguir su meta de superar las auditorías que las entidades de vigilancia o sus clientes realizan.",
-            text2: "Haremos también el acompañamiento y verificación para el cierre de planes de mejora o acciones correctivas resultantes de las distintas auditorías.",
+            text: "¿Te preparas para una certificación o una auditoría? Te acompañamos en la planeación y en las acciones necesarias para lograrlo.",
+            title: "Auditorías externas e internas",
+            text1: "Nuestro equipo cuenta con certificaciones internacionales y más de 15 años de experiencia en auditorías internas y externas. Realizamos las verificaciones de tercera parte que necesitas para superar las auditorías de entes de control o de tus clientes, incluidas las que evalúan el uso responsable de la IA.",
+            text2: "También te acompañamos en la verificación y el cierre de los planes de mejora y las acciones correctivas que resulten de cada auditoría.",
             text3: ""
         },
         {
             img: "img/news/1.3.jpg",
             svg: <SVG_Custom1 />,
-            text: "El desarrollo de software a la medida es una elaboración personalizada de acuerdo a las necesidades que tenga tu modelo de negocio, con el objetivo principal de automatizar procesos dentro de la compañía y elevar su productividad. ",
+            text: "Software diseñado para tu modelo de negocio, que automatiza procesos y eleva la productividad de tu empresa, con la opción de integrar capacidades de inteligencia artificial de forma segura.",
             title: "Software a la medida",
-            text1: "La principal ventaja que tendrás en tu negocio con un software desarrollado a la medida es que se ajusta a tus necesidades específicas desde el inicio. Otras ventajas son mayor control sobre la solución a desarrollar, flexibilidad para incluir todos los procesos que requiera la empresa.",
-            text2: "La Seguridad es lo primero, por eso nuestro ciclo de desarrollo cumple con mejores prácticas de seguridad informática en cada una de sus fases, además contamos con practicas de auditoria interna de calidad diariamente.",
+            text1: "Un software a la medida se ajusta a tus necesidades desde el inicio. Además, te da mayor control sobre la solución y la flexibilidad de incluir todos los procesos que tu empresa requiere.",
+            text2: "La seguridad es lo primero: aplicamos buenas prácticas de seguridad en cada fase del desarrollo, auditamos la calidad a diario y, cuando integramos IA, protegemos tus datos y controlamos lo que los modelos pueden hacer.",
             text3: ""
         },
         {
             img: "img/news/1.4.jpg",
             svg: <SVG_Custom3 />,
-            text: "El análisis de vulnerabilidades es usado para aumentar la seguridad del entorno de trabajo evitando que se produzcan posibles ataques. Es utilizado para identificar vulnerabilidades en los sistemas tecnologicos.",
-            title: "Analisis de vulnerabilidades",
-            text1: "Contamos con personal ampliamente especializado y certificado para realizar análisis de vulnerabilidades técnicas, pruebas de Ethical Hacking y pentesting que le permitirán tener una idea del nivel de riesgo al que está expuesto su organización.",
-            text2: "Nuestros informes no se limitan a un simple reporte técnico, van más allá y analizan cómo en caso que un atacante logre la explotación de una o varias vulnerabilidades, se afectará el sistema y el proceso de negocio que éste soporta.",
+            text: "Identificamos las vulnerabilidades de tus sistemas antes que un atacante, combinando herramientas guiadas por IA con la experiencia de especialistas certificados.",
+            title: "Análisis de vulnerabilidades",
+            text1: "Nuestro equipo especializado y certificado realiza análisis de vulnerabilidades técnicas, pruebas de hacking ético y pentesting que te muestran el nivel de riesgo real al que está expuesta tu organización.",
+            text2: "Nuestros informes van más allá del reporte técnico: explican cómo afectaría al sistema y al proceso de negocio que soporta la explotación de cada vulnerabilidad, y priorizan qué corregir primero.",
             text3: ""
         },
         {
             img: "img/news/1.5.jpg",
             svg: <SVG_Custom6 />,
-            text: "La gestión de riesgos es un enfoque estructurado para manejar la incertidumbre relativa a una amenaza a través de una secuencia de actividades humanas que incluyen la identificación, el análisis y la evaluación de riesgo, para luego establecer las estrategias de su tratamiento utilizando recursos gerenciales.",
-            title: "Gestion de riesgos",
-            text1: "Brindamos a nuestros clientes gran experiencia en los procesos de identificación, análisis, evaluación y tratamiento de riesgos usando metodologías ampliamente reconocidas y comprobadas en cualquier sector entre las cuales podemos mencionar ISO 31000, Octave, NIST 800-30, ISO 27005 entre otras.",
-            text2: "Apoyamos a nuestros clientes a definir el contexto de su organización y los criterios de impacto al negocio con el fin de apoyar en la implementación de la metodología de riesgos que aporte al negocio y que apoye en la toma de decisiones.",
-            text3: " "
+            text: "Un enfoque estructurado para identificar, analizar, evaluar y tratar los riesgos que amenazan tu negocio, incluidos los nuevos riesgos que trae la adopción de inteligencia artificial.",
+            title: "Gestión de riesgos",
+            text1: "Aplicamos metodologías reconocidas y probadas en cualquier sector, como ISO 31000, ISO/IEC 27005, NIST SP 800-30 y OCTAVE, y para los riesgos asociados a la IA, NIST AI RMF e ISO/IEC 23894.",
+            text2: "Te ayudamos a definir el contexto de tu organización y los criterios de impacto al negocio, para implementar una metodología de riesgos que aporte valor y respalde la toma de decisiones.",
+            text3: ""
         }
     ]
     return (

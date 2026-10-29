@@ -159,3 +159,9 @@ export function SVG_Custom6() {
                                         </svg>
   )
 }
+
+export function SVG_AiChip() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" className="svg replaced-svg"><path fillRule="evenodd" d="M6 5h12a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2v10h10V7zm2 2h6v6H9zM8 2h1.5v3H8zm3.25 0h1.5v3h-1.5zm3.25 0H16v3h-1.5zM8 19h1.5v3H8zm3.25 0h1.5v3h-1.5zm3.25 0H16v3h-1.5zM2 8h3v1.5H2zm0 3.25h3v1.5H2zm0 3.25h3V16H2zM19 8h3v1.5h-3zm0 3.25h3v1.5h-3zm0 3.25h3V16h-3z" /></svg>
+  )
+}

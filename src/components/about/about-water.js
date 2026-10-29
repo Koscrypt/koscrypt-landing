@@ -14,12 +14,12 @@ export default function AboutDefault({ ActiveIndex }) {
                             </div>
                             <div className="wrapper">
                                 <div className="left">
-                                    <p><strong>Koscrypt S.A.S.</strong> nace como una compañía tecnologica enfocada a generar soluciones de tecnología de calidad con amplio valor agregado, pensando en el crecimiento y seguridad de las personas y compañías.</p>
+                                    <p><strong>Koscrypt S.A.S.</strong> es una compañía de ciberseguridad y desarrollo de software. Protegemos a personas y empresas en la era de la inteligencia artificial: aseguramos los sistemas de IA que adoptan y usamos la IA para detectar y corregir riesgos más rápido, siempre con la validación de expertos certificados.</p>
                                 </div>
                                 <div className="right">
                                     <ul>
-                                        <li><span className="first">Mision:</span><span className="second">Ofrecer soluciones tecnologicas de calidad implementando las últimas tecnologías, contribuyendo con la transformación digital e innovación de la sociedad y empresas.</span></li>
-                                        <li><span className="first">Vision:</span><span className="second">Nos proyectamos, como una importante compañía, valorada y reconocida en el mercado, por su calidad en el recurso humano, potencial innovador y casos de éxito en el ámbito de la transformación digital.</span></li>
+                                        <li><span className="first">Misión:</span><span className="second">Ofrecer ciberseguridad y soluciones tecnológicas de calidad, orientadas a la IA y guiadas por IA, que impulsen la transformación digital de las empresas sin comprometer su seguridad.</span></li>
+                                        <li><span className="first">Visión:</span><span className="second">Ser una compañía referente en ciberseguridad para la era de la inteligencia artificial, reconocida por la calidad de su equipo, su capacidad de innovación y sus casos de éxito.</span></li>
                                     </ul>
                                 </div>
                             </div>
@@ -28,15 +28,16 @@ export default function AboutDefault({ ActiveIndex }) {
                             <div className="wrapper">
                                 <div className="service_list">
                                     <div className="cavani_tm_title">
-                                        <span>Consultorias</span>
+                                        <span>Consultorías</span>
                                     </div>
                                     <div className="list">
                                         <ul>
+                                            <li>Seguridad y gobierno de IA</li>
+                                            <li>Auditorías externas e internas</li>
+                                            <li>Análisis de vulnerabilidades</li>
                                             <li>Continuidad de negocio</li>
-                                            <li>Auditorias externas e internas</li>
-                                            <li>Analisis de vulnerabilidades</li>
-                                            <li>Planes de formacion en seguridad</li>
-                                            <li>Alineacion marco trabajo COBIT</li>
+                                            <li>Formación en seguridad</li>
+                                            <li>Alineación con el marco COBIT</li>
                                         </ul>
                                     </div>
                                 </div>
@@ -46,11 +47,12 @@ export default function AboutDefault({ ActiveIndex }) {
                                     </div>
                                     <div className="list">
                                         <ul>
+                                            <li>Pentesting asistido por IA</li>
                                             <li>Desarrollo como servicio</li>
                                             <li>Software a la medida</li>
-                                            <li>Desarrollo móvil</li>
-                                            <li>Desarrollo web</li>
+                                            <li>Desarrollo web y móvil</li>
                                             <li>Gestión de riesgos</li>
+                                            <li>Integración segura de IA</li>
                                         </ul>
                                     </div>
                                 </div>
@@ -58,7 +60,7 @@ export default function AboutDefault({ ActiveIndex }) {
                         </div>
                         <div className="partners">
                             <div className="cavani_tm_title">
-                                <span>Socios estrategicos</span>
+                                <span>Socios estratégicos</span>
                             </div>
                             <div className="list">
                                 <ul>
@@ -142,7 +144,7 @@ export default function AboutDefault({ ActiveIndex }) {
                         </div>
                         <div className="partners">
                             <div className="cavani_tm_title">
-                                <span>Tecnologias</span>
+                                <span>Tecnologías</span>
                             </div>
                             <div className="list">
                                 <ul>
