@@ -1,24 +1,15 @@
-import "particles.js/particles";
-import json from '../../../node_modules/particles.js/package.json'
-import React, { useEffect } from "react";
-export default function AuthorDefault() {
-  useEffect(() => {
-    const particlesJS = window.particlesJS;
-    particlesJS.load("particles-js", "particlesConfig.json", function () {
-    });
-  }, []);
+import React from "react";
 
+export default function AuthorDefault() {
   return (
     <>
       <div className="author_image">
         <div
           className="main"
-          data-img-url="img/about/5.png"
-          style={{ backgroundImage: `url(img/about/5.png)` }}
+          role="img"
+          aria-label="Ciudad isométrica formada por chips y pistas de circuito"
+          style={{ backgroundImage: `url(img/about/pcb-city.svg)` }}
         ></div>
-        <div className="particle_wrapper">
-          <div id="particles-js" />
-        </div>
       </div>
     </>
   );
