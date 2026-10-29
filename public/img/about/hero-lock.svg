@@ -1,68 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" preserveAspectRatio="xMidYMid slice">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" preserveAspectRatio="xMidYMid slice" class="hl-run" aria-hidden="true" focusable="false">
 <defs>
-  <filter id="raised" x="-30%" y="-30%" width="160%" height="160%">
+  <filter id="hl-raised" x="-30%" y="-30%" width="160%" height="160%">
     <feDropShadow dx="18" dy="20" stdDeviation="20" flood-color="#8e9ab0" flood-opacity=".9"/>
     <feDropShadow dx="-14" dy="-14" stdDeviation="16" flood-color="#ffffff" flood-opacity=".9"/>
   </filter>
-  <filter id="raisedSoft" x="-30%" y="-30%" width="160%" height="160%">
+  <filter id="hl-raisedSoft" x="-30%" y="-30%" width="160%" height="160%">
     <feDropShadow dx="9" dy="9" stdDeviation="9" flood-color="#8e9ab0" flood-opacity=".8"/>
     <feDropShadow dx="-6" dy="-6" stdDeviation="7" flood-color="#ffffff"/>
   </filter>
-  <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+  <filter id="hl-glow" x="-200%" y="-200%" width="500%" height="500%">
     <feGaussianBlur stdDeviation="6"/>
   </filter>
-  <radialGradient id="plate" cx="45%" cy="40%" r="60%">
+  <radialGradient id="hl-plate" cx="45%" cy="40%" r="60%">
     <stop offset="0" stop-color="#d3dae4"/>
     <stop offset="1" stop-color="#dfe5ed"/>
   </radialGradient>
-  <linearGradient id="graphite" x1="0" y1="0" x2="1" y2="1">
+  <linearGradient id="hl-graphite" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#454c58"/>
     <stop offset=".55" stop-color="#2a2f37"/>
     <stop offset="1" stop-color="#1a1d23"/>
   </linearGradient>
-  <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+  <linearGradient id="hl-steel" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#5d6573"/>
     <stop offset=".3" stop-color="#c9d0da"/>
     <stop offset=".55" stop-color="#8a93a1"/>
     <stop offset="1" stop-color="#3b414b"/>
   </linearGradient>
-  <radialGradient id="keyPlate" cx="40%" cy="35%" r="70%">
+  <radialGradient id="hl-keyPlate" cx="40%" cy="35%" r="70%">
     <stop offset="0" stop-color="#565e6b"/>
     <stop offset="1" stop-color="#2b3038"/>
   </radialGradient>
 </defs>
 <style>
-  .trace { fill: none; stroke: #9aa4b5; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
-  .pulse { fill: none; stroke: #1e2229; stroke-width: 3.4; stroke-linecap: round; stroke-dasharray: 26 1400; opacity: 0; animation: run 6.5s linear infinite; }
-  .shackle { animation: snap .55s cubic-bezier(.5, 0, .75, 1) 3.6s both; }
-  .status { fill: #eef4fb; animation: light-on .3s ease-out 4.05s both; }
-  .status-glow { fill: #ffffff; opacity: .9; animation: glow-on .6s ease-out 4.05s both; }
-  .wave { fill: none; stroke: #1e2229; stroke-width: 3; opacity: 0; transform-box: fill-box; transform-origin: center; animation: wave 1.4s ease-out 4.05s both; }
-  @keyframes run { from { stroke-dashoffset: 1426; opacity: .85; } to { stroke-dashoffset: 0; opacity: .85; } }
-  @keyframes snap {
+  .hl-trace { fill: none; stroke: #9aa4b5; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .hl-pulse { fill: none; stroke: #1e2229; stroke-width: 3.4; stroke-linecap: round; stroke-dasharray: 26 1400; opacity: 0; animation: hl-run 6.5s linear infinite; }
+  .hl-status { fill: #eef4fb; }
+  .hl-status-glow { fill: #ffffff; opacity: .9; }
+  .hl-wave { fill: none; stroke: #1e2229; stroke-width: 3; opacity: 0; transform-box: fill-box; transform-origin: center; }
+  .hl-run .hl-shackle { animation: hl-snap .55s cubic-bezier(.5, 0, .75, 1) var(--hl-lock-at, 3.6s) both; }
+  .hl-run .hl-status { animation: hl-light-on .3s ease-out calc(var(--hl-lock-at, 3.6s) + .45s) both; }
+  .hl-run .hl-status-glow { animation: hl-glow-on .6s ease-out calc(var(--hl-lock-at, 3.6s) + .45s) both; }
+  .hl-run .hl-wave { animation: hl-wave 1.4s ease-out calc(var(--hl-lock-at, 3.6s) + .45s) both; }
+  @keyframes hl-run { from { stroke-dashoffset: 1426; opacity: .85; } to { stroke-dashoffset: 0; opacity: .85; } }
+  @keyframes hl-snap {
     0% { transform: translateY(-58px); }
     82% { transform: translateY(5px); }
     100% { transform: translateY(0); }
   }
-  @keyframes light-on { from { fill: #4f5664; } to { fill: #eef4fb; } }
-  @keyframes glow-on { from { opacity: 0; } to { opacity: .9; } }
-  @keyframes wave {
+  @keyframes hl-light-on { from { fill: #4f5664; } to { fill: #eef4fb; } }
+  @keyframes hl-glow-on { from { opacity: 0; } to { opacity: .9; } }
+  @keyframes hl-wave {
     0% { opacity: .55; transform: scale(.55); }
     100% { opacity: 0; transform: scale(1.35); }
   }
   @media (prefers-reduced-motion: reduce) {
-    .pulse, .shackle, .status, .status-glow, .wave { animation: none; }
+    .hl-pulse, .hl-run .hl-shackle, .hl-run .hl-status, .hl-run .hl-status-glow, .hl-run .hl-wave { animation: none; }
   }
 </style>
 <rect width="800" height="1200" fill="#e4e9f0"/>
-<path d="M70.0,640.0 L80.0,640.0 L40.0,600.0 L40.0,200.0" class="trace"/>
-<path d="M730.0,640.0 L700.0,640.0 L760.0,700.0 L760.0,1000.0" class="trace"/>
-<path d="M400.0,310.0 L400.0,160.0 L340.0,100.0 L120.0,100.0" class="trace"/>
-<path d="M400.0,970.0 L400.0,1060.0 L450.0,1110.0 L720.0,1110.0" class="trace"/>
-<path d="M167.0,407.0 L110.0,300.0 L110.0,120.0" class="trace"/>
-<path d="M633.0,407.0 L640.0,260.0 L700.0,260.0 L700.0,80.0" class="trace"/>
-<path d="M167.0,873.0 L150.0,950.0 L150.0,1120.0" class="trace"/>
-<path d="M633.0,873.0 L660.0,920.0 L580.0,920.0" class="trace"/>
+<path d="M70.0,640.0 L80.0,640.0 L40.0,600.0 L40.0,200.0" class="hl-trace"/>
+<path d="M730.0,640.0 L700.0,640.0 L760.0,700.0 L760.0,1000.0" class="hl-trace"/>
+<path d="M400.0,310.0 L400.0,160.0 L340.0,100.0 L120.0,100.0" class="hl-trace"/>
+<path d="M400.0,970.0 L400.0,1060.0 L450.0,1110.0 L720.0,1110.0" class="hl-trace"/>
+<path d="M167.0,407.0 L110.0,300.0 L110.0,120.0" class="hl-trace"/>
+<path d="M633.0,407.0 L640.0,260.0 L700.0,260.0 L700.0,80.0" class="hl-trace"/>
+<path d="M167.0,873.0 L150.0,950.0 L150.0,1120.0" class="hl-trace"/>
+<path d="M633.0,873.0 L660.0,920.0 L580.0,920.0" class="hl-trace"/>
 <circle cx="40.0" cy="200.0" r="8" fill="#3a404a"/><circle cx="40.0" cy="200.0" r="4" fill="#e4e9f0"/>
 <circle cx="760.0" cy="1000.0" r="8" fill="#3a404a"/><circle cx="760.0" cy="1000.0" r="4" fill="#e4e9f0"/>
 <circle cx="120.0" cy="100.0" r="8" fill="#3a404a"/><circle cx="120.0" cy="100.0" r="4" fill="#e4e9f0"/>
@@ -71,34 +74,34 @@
 <circle cx="700.0" cy="80.0" r="8" fill="#3a404a"/><circle cx="700.0" cy="80.0" r="4" fill="#e4e9f0"/>
 <circle cx="150.0" cy="1120.0" r="8" fill="#3a404a"/><circle cx="150.0" cy="1120.0" r="4" fill="#e4e9f0"/>
 <circle cx="580.0" cy="920.0" r="8" fill="#3a404a"/><circle cx="580.0" cy="920.0" r="4" fill="#e4e9f0"/>
-<path d="M70.0,640.0 L80.0,640.0 L40.0,600.0 L40.0,200.0" class="pulse" style="animation-delay:-0s"/>
-<path d="M400.0,970.0 L400.0,1060.0 L450.0,1110.0 L720.0,1110.0" class="pulse" style="animation-delay:-1.6s"/>
-<path d="M633.0,407.0 L640.0,260.0 L700.0,260.0 L700.0,80.0" class="pulse" style="animation-delay:-3.2s"/>
-<path d="M633.0,873.0 L660.0,920.0 L580.0,920.0" class="pulse" style="animation-delay:-4.800000000000001s"/>
+<path d="M70.0,640.0 L80.0,640.0 L40.0,600.0 L40.0,200.0" class="hl-pulse" style="animation-delay:-0s"/>
+<path d="M400.0,970.0 L400.0,1060.0 L450.0,1110.0 L720.0,1110.0" class="hl-pulse" style="animation-delay:-1.6s"/>
+<path d="M633.0,407.0 L640.0,260.0 L700.0,260.0 L700.0,80.0" class="hl-pulse" style="animation-delay:-3.2s"/>
+<path d="M633.0,873.0 L660.0,920.0 L580.0,920.0" class="hl-pulse" style="animation-delay:-4.800000000000001s"/>
 <path d="M70,640 a330,330 0 1,0 660,0 a330,330 0 1,0 -660,0" fill="none" stroke="#8f9aad" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(-1 -1)"/><path d="M70,640 a330,330 0 1,0 660,0 a330,330 0 1,0 -660,0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(1.2 1.2)" opacity=".9"/>
-<circle cx="400" cy="640" r="250" fill="url(#plate)"/><path d="M150,640 a250,250 0 1,0 500,0 a250,250 0 1,0 -500,0" fill="none" stroke="#97a2b5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(-1 -1)"/><path d="M150,640 a250,250 0 1,0 500,0 a250,250 0 1,0 -500,0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(1.2 1.2)" opacity=".9"/>
+<circle cx="400" cy="640" r="250" fill="url(#hl-plate)"/><path d="M150,640 a250,250 0 1,0 500,0 a250,250 0 1,0 -500,0" fill="none" stroke="#97a2b5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(-1 -1)"/><path d="M150,640 a250,250 0 1,0 500,0 a250,250 0 1,0 -500,0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(1.2 1.2)" opacity=".9"/>
 
 <!-- "secured" wave released when the lock closes -->
-<circle cx="400" cy="640" r="240" class="wave"/>
+<circle cx="400" cy="640" r="240" class="hl-wave"/>
 
 <!-- shackle (drawn behind the body) -->
-<g class="shackle">
-  <path d="M318,625 L318,487 A82,82 0 0 1 482,487 L482,625" fill="none" stroke="url(#steel)" stroke-width="40" stroke-linecap="round" filter="url(#raisedSoft)"/>
+<g class="hl-shackle">
+  <path d="M318,625 L318,487 A82,82 0 0 1 482,487 L482,625" fill="none" stroke="url(#hl-steel)" stroke-width="40" stroke-linecap="round" filter="url(#hl-raisedSoft)"/>
   <path d="M318,625 L318,487 A82,82 0 0 1 482,487 L482,625" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity=".55" transform="translate(-11 -4)"/>
 </g>
 
 <!-- graphite body -->
-<rect x="250" y="555" width="300" height="250" rx="44" fill="url(#graphite)" filter="url(#raised)"/>
+<rect x="250" y="555" width="300" height="250" rx="44" fill="url(#hl-graphite)" filter="url(#hl-raised)"/>
 <rect x="251.5" y="556.5" width="297" height="247" rx="42.5" fill="none" stroke="#ffffff" stroke-width="1.5" opacity=".22"/>
 <path d="M294,557 L506,557" stroke="#ffffff" stroke-width="2" opacity=".35" stroke-linecap="round"/>
 
 <!-- keyhole plate and keyhole -->
-<circle cx="400" cy="670" r="58" fill="url(#keyPlate)"/>
+<circle cx="400" cy="670" r="58" fill="url(#hl-keyPlate)"/>
 <circle cx="400" cy="670" r="58" fill="none" stroke="#ffffff" stroke-width="1.5" opacity=".25"/>
 <circle cx="400" cy="658" r="16" fill="#0c0e11"/>
 <path d="M392,668 L387,700 Q400,706 413,700 L408,668 Z" fill="#0c0e11"/>
 
 <!-- status light: dim while open, lit once locked -->
-<circle cx="400" cy="771" r="11" class="status-glow" filter="url(#glow)"/>
-<circle cx="400" cy="771" r="5.5" class="status"/>
+<circle cx="400" cy="771" r="11" class="hl-status-glow" filter="url(#hl-glow)"/>
+<circle cx="400" cy="771" r="5.5" class="hl-status"/>
 </svg>
