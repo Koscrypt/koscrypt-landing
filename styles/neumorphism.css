@@ -255,6 +255,9 @@ body {
   box-shadow: var(--nm-raised);
   transition: box-shadow 0.25s ease;
 }
+.cavani_tm_news .news_list > ul > li .list_inner {
+  cursor: pointer;
+}
 .cavani_tm_news .news_list > ul > li .list_inner:hover {
   box-shadow: var(--nm-inset);
 }
@@ -335,6 +338,9 @@ body {
 }
 
 /* Service and news detail modal */
+.cavani_tm_modalbox .news_popup_informations .text {
+  margin-bottom: 16px;
+}
 .cavani_tm_modalbox .box_inner {
   border-radius: var(--nm-radius-shell);
   background-color: var(--nm-bg);

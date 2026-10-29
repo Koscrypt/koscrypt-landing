@@ -10,24 +10,37 @@ export default function NewsDefault({ ActiveIndex }) {
     function toggleModalFour() {
         setIsOpen4(!isOpen4);
     }
+    function openArticle(item) {
+        setModalContent(item);
+        setIsOpen4(true);
+    }
     const news = [
         {
-            img: "img/news/almacenamiento-en-la-nube.webp",
-            tag: "Desarrollo en la nube",
-            date: "Diciembre 10, 2022",
-            title: "Cómo el desarrollo en la nube supera a los servidores físicos: ventajas y beneficios",
-            text1: `El desarrollo en nube ofrece varias ventajas sobre el uso de servidores físicos. Una de las principales ventajas es la escalabilidad. Al utilizar la nube, es posible aumentar o disminuir la cantidad de recursos de forma rápida y sencilla, sin necesidad de adquirir o instalar hardware adicional. Esto puede ser muy útil en situaciones en las que se espera un aumento temporal en el tráfico o en la carga de trabajo.`,
-            text2: 'Otra ventaja del desarrollo en nube es la disponibilidad. Al utilizar servidores en la nube, es posible acceder a los recursos de forma remota, lo que permite a los desarrolladores trabajar desde cualquier lugar con conexión a internet. Esto puede mejorar la eficiencia y flexibilidad del equipo de desarrollo.',
-            text3: `Además, el desarrollo en nube también ofrece un alto nivel de seguridad. Los proveedores de nube suelen contar con equipos de seguridad altamente cualificados y con medidas de seguridad avanzadas para proteger los datos y los sistemas de sus clientes. Esto puede ser una ventaja importante para las empresas que necesitan proteger su información confidencial y cumplir con normativas y leyes en materia de seguridad. Por otro lado, el desarrollo en nube también puede resultar más económico que el uso de servidores físicos. Al utilizar la nube, las empresas solo pagan por los recursos que utilizan, lo que puede resultar más barato que comprar y mantener servidores físicos`
+            img: "img/news/desarrollo-seguro-software.jpg",
+            tag: "Vulnerabilidad crítica en PHP",
+            date: "Octubre 28, 2026",
+            title: "PHP2Shell: vulnerabilidades críticas en PHP permiten tomar control de servidores web sin autenticación",
+            text1: `El 21 de octubre de 2026 el equipo de PHP publicó parches de emergencia para dos vulnerabilidades críticas conocidas como «PHP2Shell»: CVE-2026-109618 y CVE-2026-109619, ambas con una puntuación de 9.2 en CVSS v4.0. Las dos permiten que un atacante, sin necesidad de credenciales, ejecute código de forma remota en el servidor. Afectan a cualquier instalación de PHP que atienda peticiones web, ya sea con Apache (mod_php), PHP-FPM, php-cgi, FrankenPHP o LiteSpeed, en las versiones anteriores a 8.2.35, 8.3.36, 8.4.27 y 8.5.12. Eso incluye sitios en WordPress, tiendas en línea y aplicaciones empresariales construidas sobre PHP.`,
+            text2: `El riesgo es real y actual: AWS detectó intentos de explotación desde el 17 de octubre, antes incluso de que la falla se hiciera pública, y el 26 de octubre la agencia de ciberseguridad de Estados Unidos (CISA) incluyó ambas vulnerabilidades en su catálogo de fallas explotadas activamente. La recomendación es clara: actualizar de inmediato a PHP 8.5.12, 8.4.27, 8.3.36 u 8.2.35, empezando por los sistemas expuestos a internet. Si un servidor no puede actualizarse de inmediato, o usa una versión sin soporte (8.1 o anterior), debe aislarse o desconectarse. Mientras tanto, desactivar session.upload_progress.enabled, revisar la configuración de memory_limit y filtrar el tráfico con un firewall de aplicaciones web reduce la exposición, aunque solo el parche corrige el problema. Además, el 23 de octubre se reveló una tercera falla, CVE-2026-115560, que aún no tiene parche y se mitiga desactivando esa misma función de progreso de carga.`,
+            text3: `En Koscrypt estamos preparados para aplicar el parche correctivo en tus servidores. Inventariamos todas las instalaciones de PHP de tu organización, incluidas las que vienen dentro de otros productos o contenedores; aplicamos la actualización con un plan de pruebas para que tus aplicaciones sigan funcionando, y aplicamos las mitigaciones temporales donde no se pueda actualizar todavía. También revisamos tus registros en busca de señales de compromiso, como procesos de PHP que abren una consola o descargan herramientas. Escríbenos y solicita tu diagnóstico gratuito: te ayudamos a saber hoy mismo si estás expuesto.`
         },
         {
-            img: "img/news/desarrollo-seguro-software.jpg",
-            tag: "Desarrollo seguro",
-            date: "Noviembre 8, 2022",
-            title: "La seguridad informática: un componente esencial en el desarrollo de software",
-            text1: `La seguridad informática es esencial en el desarrollo de software ya que garantiza la protección de la información y los sistemas de una empresa o organización contra posibles ataques o violaciones de seguridad. Esto es importante ya que un ataque cibernético o una violación de seguridad pueden tener un impacto negativo en la reputación de la empresa y en sus operaciones diarias.`,
-            text2: `Además, la seguridad informática también es importante para cumplir con ciertas normativas y leyes que exigen un nivel determinado de seguridad en el manejo de la información. Incumplir con estas normativas puede tener consecuencias graves para la empresa, como sanciones económicas o incluso cierres temporales. Por otro lado, la seguridad informática también es importante para proteger la información confidencial de los usuarios del software. Esto incluye datos personales, como nombres, direcciones, números de teléfono y correos electrónicos, así como información financiera, como números de tarjetas de crédito o cuentas bancarias. Proteger esta información es fundamental para mantener la confianza y la satisfacción de los usuarios del software.`,
-            text3: `En resumen, la seguridad informática es fundamental en el desarrollo de software ya que ayuda a proteger la información y los sistemas de una empresa, a cumplir con normativas y leyes, y a mantener la confianza y la satisfacción de los usuarios del software. Tener un alto nivel de seguridad informática es esencial para garantizar el correcto funcionamiento y el éxito de cualquier proyecto de desarrollo de software.`
+            img: "img/news/1.3.jpg",
+            tag: "Actualización urgente de .NET",
+            date: "Octubre 27, 2026",
+            title: "Microsoft publica una actualización de emergencia para .NET por una falla crítica en la descompresión Brotli",
+            text1: `El 25 de octubre de 2026 Microsoft lanzó una actualización fuera de su ciclo habitual para .NET 8, 9, 10 y 11. La falla principal, CVE-2026-111497 (CVSS 9.2), es un desbordamiento de búfer en la descompresión Brotli que un atacante sin autenticación podría aprovechar para leer o corromper la memoria del proceso, con riesgo de fuga de información, caída del servicio o escalamiento de privilegios. Afecta a todos los sistemas operativos.`,
+            text2: `La misma actualización corrige otras tres vulnerabilidades, entre ellas dos que el parche de octubre no había resuelto por completo. Según el tipo de despliegue, hay que instalar el nuevo runtime y reiniciar la aplicación, volver a compilar y publicar las aplicaciones autocontenidas, o reconstruir las imágenes de contenedor con la versión corregida.`,
+            text3: `Si tu empresa tiene aplicaciones en .NET, te ayudamos a identificar qué servicios dependen de las versiones afectadas y a desplegar la actualización sin interrumpir tu operación.`
+        },
+        {
+            img: "img/news/1.4.jpg",
+            tag: "Firewalls WatchGuard",
+            date: "Octubre 28, 2026",
+            title: "WatchGuard corrige siete vulnerabilidades críticas en los firewalls Firebox",
+            text1: `El 27 de octubre de 2026 WatchGuard publicó correcciones para 18 vulnerabilidades en Fireware OS, el sistema de sus firewalls Firebox. Siete de ellas son críticas, con puntuaciones entre 9.1 y 9.5, y varias permiten ejecutar código de forma remota sin autenticación, a través de componentes como WireGuard, el servicio de autenticación con Active Directory, el proxy SIP y el portal de acceso.`,
+            text2: `Las correcciones están disponibles en Fireware OS 2026.4 y 12.12.4, y en la versión 12.5.22 para los equipos T15 y T35. Hasta ahora no se ha reportado explotación activa, pero el firewall es la puerta de entrada de la red y una falla en él compromete todo lo que protege.`,
+            text3: `Si tu red depende de un Firebox, revisamos contigo la versión instalada, planificamos la actualización en una ventana de mantenimiento y verificamos que las reglas y las VPN sigan funcionando después del cambio.`
         },
     ]
     return (
@@ -44,11 +57,10 @@ export default function NewsDefault({ ActiveIndex }) {
                             <ul>
                                 {news.map((item, i) => (
                                     <li key={i}>
-                                        <div className="list_inner">
-                                            <div className="image" onClick={toggleModalFour}>
-                                                <img src="img/thumbs/4-3.jpg" alt="Desarrollo de software" />
+                                        <div className="list_inner" onClick={() => openArticle(item)}>
+                                            <div className="image">
+                                                <img src="img/thumbs/4-3.jpg" alt={item.tag} />
                                                 <div className="main" data-img-url={item.img}></div>
-                                                <a className="cavani_tm_full_link" href="#" onClick={() => setModalContent(item)}></a>
                                             </div>
                                             <div className="details">
                                                 <div className="metabox">
@@ -56,8 +68,8 @@ export default function NewsDefault({ ActiveIndex }) {
                                                         <h3 className="category">{item.tag}</h3>
                                                         <span className="date">{item.date}</span>
                                                     </div>
-                                                    <div className="title" onClick={toggleModalFour}>
-                                                        <h1><a href="#">{item.title}</a></h1>
+                                                    <div className="title">
+                                                        <h1><a href="#" onClick={(e) => e.preventDefault()}>{item.title}</a></h1>
                                                     </div>
                                                 </div>
                                             </div>
