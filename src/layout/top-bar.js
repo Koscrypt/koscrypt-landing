@@ -1,21 +1,27 @@
-import React, {useState} from 'react'
+import React from 'react'
 
 export default function TopBar({toggleTrueFalse, isToggled}) {
-
 
     return (
         <div>
             <div className="cavani_tm_topbar">
                 <div className="topbar_inner">
                     <div className="logo">
-                        <a href="#"><img src="img/logo/dark.png" alt="Koscrypt" /></a>
+                        <a href="#inicio" aria-label="Koscrypt, ir al inicio"><img src="img/logo/dark.png" alt="Koscrypt" /></a>
                     </div>
                     <div className="trigger">
-                        <div onClick={toggleTrueFalse} className={!isToggled ? "hamburger hamburger--slider" : "hamburger hamburger--slider is-active"}>
-                            <div className="hamburger-box">
-                                <div className="hamburger-inner"></div>
-                            </div>
-                        </div>
+                        <button
+                            type="button"
+                            onClick={toggleTrueFalse}
+                            className={!isToggled ? "hamburger hamburger--slider" : "hamburger hamburger--slider is-active"}
+                            aria-label={isToggled ? "Cerrar menú" : "Abrir menú"}
+                            aria-expanded={isToggled}
+                            aria-controls="menu-movil"
+                        >
+                            <span className="hamburger-box">
+                                <span className="hamburger-inner"></span>
+                            </span>
+                        </button>
                     </div>
                 </div>
             </div>

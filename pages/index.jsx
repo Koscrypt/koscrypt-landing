@@ -1,5 +1,6 @@
 import dynamic from "next/dynamic";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
+import navItems from "../src/layout/nav-items";
 import ContactDefault from "../src/components/contact/contact-water";
 import HomeDefault from "../src/components/home/home-water";
 import Layout from "../src/layout/layout";
@@ -10,15 +11,10 @@ import Modalbox from "../src/layout/modalbox";
 import TopBar from "../src/layout/top-bar";
 import Service from "../src/components/service/service-water";
 import News from "../src/components/news/news-water";
+import AboutDefault from "../src/components/about/about-water";
 
 const AuthorDefault = dynamic(
   () => import("../src/components/author/author-water"),
-  {
-    ssr: false,
-  }
-);
-const AboutDefault = dynamic(
-  () => import("../src/components/about/about-water"),
   {
     ssr: false,
   }
@@ -27,9 +23,27 @@ const AboutDefault = dynamic(
 export default function Home() {
     const [ActiveIndex, setActiveIndex] = useState(0);
     const handleOnClick = (index) => {
-      setActiveIndex(index); // remove the curly braces
-      setToggled(false)
+      setActiveIndex(index);
+      setToggled(false);
+      const item = navItems.find((n) => n.index === index);
+      if (item) window.history.replaceState(null, "", `#${item.id}`);
+      // Move focus to the content so keyboard and screen reader users land on the new section
+      document.getElementById("contenido")?.focus({ preventScroll: true });
     };
+
+    // Open the section named in the URL hash (e.g. /#servicios)
+    useEffect(() => {
+      const openFromHash = () => {
+        const item = navItems.find((n) => `#${n.id}` === window.location.hash);
+        if (item) setActiveIndex(item.index);
+      };
+      const timer = setTimeout(openFromHash, 0);
+      window.addEventListener("hashchange", openFromHash);
+      return () => {
+        clearTimeout(timer);
+        window.removeEventListener("hashchange", openFromHash);
+      };
+    }, []);
 
     const [isToggled, setToggled] = useState(false);
     const toggleTrueFalse = () => setToggled(!isToggled);
@@ -37,6 +51,7 @@ export default function Home() {
     return (
       <div>
         <Layout>
+          <a className="skip_link" href="#contenido">Saltar al contenido</a>
           <Header handleOnClick={handleOnClick} ActiveIndex={ActiveIndex} />
           <LeftRightBar />
           <TopBar toggleTrueFalse={toggleTrueFalse} isToggled={isToggled} />
@@ -48,7 +63,7 @@ export default function Home() {
           {/* <!-- MAINPART --> */}
           <div className="cavani_tm_mainpart">
             <AuthorDefault />
-            <div className="main_content">
+            <main className="main_content" id="contenido" tabIndex={-1}>
               <HomeDefault
                 ActiveIndex={ActiveIndex}
                 handleOnClick={handleOnClick}
@@ -57,7 +72,7 @@ export default function Home() {
               <Service ActiveIndex={ActiveIndex} />
               <News ActiveIndex={ActiveIndex} />
               <ContactDefault ActiveIndex={ActiveIndex} />
-            </div>
+            </main>
           </div>
           {/* MAINPART */}
         </Layout>

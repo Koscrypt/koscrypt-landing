@@ -1,0 +1,35 @@
+# Koscrypt
+
+> Koscrypt S.A.S. es una compañía colombiana de ciberseguridad y desarrollo de software, con sede en Bogotá. Hace ciberseguridad orientada a IA (protege los asistentes, agentes y modelos de lenguaje que las empresas adoptan) y guiada por IA (usa inteligencia artificial para encontrar y corregir riesgos más rápido). Cada hallazgo lo valida un especialista certificado.
+
+- Sitio web: https://www.koscrypt.com/
+- Correo: admin@koscrypt.com
+- WhatsApp y teléfono: +57 319 589 96 14
+- Ubicación: Bogotá, Colombia
+- LinkedIn: https://www.linkedin.com/company/koscrypt/
+- GitHub: https://github.com/koscrypt
+
+## Oferta de entrada
+
+- Diagnóstico de seguridad gratuito: un especialista certificado revisa, sin costo y sin compromiso, el estado de seguridad de la empresa y señala los riesgos más urgentes y por dónde empezar. Se solicita por WhatsApp o desde el formulario de https://www.koscrypt.com/#contacto
+
+## Servicios
+
+Todos los servicios están guiados por IA y validados por expertos.
+
+- [Análisis de vulnerabilidades](https://www.koscrypt.com/#servicios): análisis de vulnerabilidades técnicas, hacking ético y pentesting guiados por IA; informes que explican el impacto en el negocio y priorizan qué corregir primero.
+- [Auditorías externas e internas](https://www.koscrypt.com/#servicios): verificaciones de tercera parte para certificaciones y entes de control; la IA revisa documentación y evidencias frente a la norma; acompañamiento hasta cerrar los planes de mejora.
+- [Gestión de riesgos](https://www.koscrypt.com/#servicios): identificación, análisis, evaluación y tratamiento de riesgos con ISO 31000, ISO/IEC 27005, NIST SP 800-30 y OCTAVE.
+- [Software a la medida](https://www.koscrypt.com/#servicios): desarrollo seguro desde el diseño, con revisión de código asistida por IA.
+- [Desarrollo como servicio](https://www.koscrypt.com/#servicios): modelo ágil por ciclos cortos en el que el cliente sigue el avance sin necesidad de conocimientos técnicos.
+- Continuidad de negocio, formación en seguridad y alineación con el marco COBIT.
+
+## Equipo y certificaciones
+
+Más de 15 años de experiencia en auditorías. Certificaciones del equipo: Certified in Cybersecurity (ISC2), Certified Ethical Hacker (CEH), auditor líder ISO 22301, auditor ISO/IEC 27001, TOGAF, COBIT Foundation, Google Cloud Engineer y Scrum Developer.
+
+## Alertas recientes
+
+- [PHP2Shell (CVE-2026-109618 y CVE-2026-109619)](https://www.koscrypt.com/#php2shell-vulnerabilidades-criticas-php): ejecución remota de código sin autenticación en PHP, explotada activamente. Versiones corregidas: 8.2.35, 8.3.36, 8.4.27 y 8.5.12. Koscrypt está preparado para aplicar el parche correctivo, aplicar mitigaciones temporales y revisar señales de compromiso.
+- [Actualización de emergencia de .NET (CVE-2026-111497)](https://www.koscrypt.com/#dotnet-actualizacion-emergencia-brotli): desbordamiento de búfer en la descompresión Brotli en .NET 8, 9, 10 y 11.
+- [WatchGuard Fireware OS](https://www.koscrypt.com/#watchguard-vulnerabilidades-criticas-firebox): siete vulnerabilidades críticas en firewalls Firebox, corregidas en 2026.4 y 12.12.4.

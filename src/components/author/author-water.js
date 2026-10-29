@@ -3,6 +3,8 @@ import React, { useEffect } from "react";
 
 export default function AuthorDefault() {
   useEffect(() => {
+    // Skip the floating particles for people who ask for less motion
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const particlesJS = window.particlesJS;
     particlesJS.load("particles-js", "particlesConfig.json", function () {
     });
@@ -10,11 +12,9 @@ export default function AuthorDefault() {
 
   return (
     <>
-      <div className="author_image">
+      <div className="author_image" aria-hidden="true">
         <div
           className="main"
-          role="img"
-          aria-label="Ciudad isométrica formada por chips y pistas de circuito"
           style={{ backgroundImage: `url(img/about/pcb-city.svg)` }}
         ></div>
         <div className="particle_wrapper">
