@@ -23,7 +23,7 @@ export default function HomeDefault({ ActiveIndex, handleOnClick }) {
             </h3>
             <div className="cavani_tm_button transition_link">
               <Link href="#contact" onClick={() => handleOnClick(4)}>
-                Habla con un experto
+                Solicita tu diagnóstico gratis
               </Link>
             </div>
           </div>

@@ -49,6 +49,10 @@ export default function ContactDefault({ ActiveIndex }) {
                         <div className="cavani_tm_title">
                             <span>Contáctanos</span>
                         </div>
+                        <div className="free_assessment">
+                            <h3>Solicita tu diagnóstico de seguridad gratuito</h3>
+                            <p>Un especialista certificado revisa contigo, sin costo y sin compromiso, el estado de seguridad de tu empresa. Te decimos cuáles son tus riesgos más urgentes y por dónde empezar a corregirlos.</p>
+                        </div>
                         <div className="short_info">
                             <ul>
                                 <li>
@@ -66,7 +70,7 @@ export default function ContactDefault({ ActiveIndex }) {
                                 <li>
                                     <div className="list_inner">
                                         <i className="icon-mobile"></i>
-                                        <span><a href="https://wa.me/573195899614?text=Hola%20me%20interesan%20los%20servicios">+57 319 589 96 14 </a></span>
+                                        <span><a href="https://wa.me/573195899614?text=Hola%2C%20quiero%20solicitar%20el%20diagn%C3%B3stico%20de%20seguridad%20gratuito">+57 319 589 96 14 </a></span>
                                     </div>
                                 </li>
                             </ul>
@@ -136,7 +140,7 @@ export default function ContactDefault({ ActiveIndex }) {
                                                         onChange={(e) => onChange(e)}
                                                         value={Message}
                                                         id="message"
-                                                        placeholder="Mensaje"
+                                                        placeholder="Cuéntanos sobre tu empresa y qué te preocupa"
                                                     />
                                                 </li>
                                             </ul>
@@ -145,7 +149,7 @@ export default function ContactDefault({ ActiveIndex }) {
                                                     className='a'
                                                     type="submit"
                                                     id="send_message"
-                                                    value="Enviar"
+                                                    value="Solicitar diagnóstico gratuito"
                                                 />
                                             </div>
                                         </div>
