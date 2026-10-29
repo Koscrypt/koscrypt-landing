@@ -32,12 +32,11 @@ export default function AboutDefault({ ActiveIndex }) {
                                     </div>
                                     <div className="list">
                                         <ul>
-                                            <li>Seguridad y gobierno de IA</li>
+                                            <li>Continuidad de negocio</li>
                                             <li>Auditorías externas e internas</li>
                                             <li>Análisis de vulnerabilidades</li>
-                                            <li>Continuidad de negocio</li>
-                                            <li>Formación en seguridad</li>
-                                            <li>Alineación con el marco COBIT</li>
+                                            <li>Planes de formación en seguridad</li>
+                                            <li>Alineación con el marco de trabajo COBIT</li>
                                         </ul>
                                     </div>
                                 </div>
@@ -47,12 +46,11 @@ export default function AboutDefault({ ActiveIndex }) {
                                     </div>
                                     <div className="list">
                                         <ul>
-                                            <li>Pentesting asistido por IA</li>
                                             <li>Desarrollo como servicio</li>
                                             <li>Software a la medida</li>
-                                            <li>Desarrollo web y móvil</li>
+                                            <li>Desarrollo móvil</li>
+                                            <li>Desarrollo web</li>
                                             <li>Gestión de riesgos</li>
-                                            <li>Integración segura de IA</li>
                                         </ul>
                                     </div>
                                 </div>
