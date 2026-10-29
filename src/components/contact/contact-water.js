@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react'
 import { customCursor } from '../../plugin/plugin';
-import emailjs from '@emailjs/browser';
-import ApiKey from '../../services/email'
+
+const WHATSAPP_NUMBER = "573195899614";
 
 export default function ContactDefault({ ActiveIndex }) {
     const [trigger, setTrigger] = useState(false);
@@ -9,7 +9,7 @@ export default function ContactDefault({ ActiveIndex }) {
         customCursor();
     });
 
-    const [form, setForm] = useState({ Mail: "", Name: "",Subject:"Nuevo servicio solicitado", Message: "" });
+    const [form, setForm] = useState({ Mail: "", Name: "", Message: "" });
     const [active, setActive] = useState(null);
     const [error, setError] = useState(false);
     const [success, setSuccess] = useState(false);
@@ -22,16 +22,15 @@ export default function ContactDefault({ ActiveIndex }) {
 
     const onSubmit = (e) => {
         e.preventDefault();
-        if (Mail && Name && Message) {
-            emailjs.send(ApiKey.SERVICE_ID, ApiKey.TEMPLATE_ID, form, ApiKey.USER_ID)
-            .then((res) => {
-                setSuccess(true);
-            },
-            (error) => {setError(true);
-                setTimeout(() => {
-                    setError(false);
-                }, 2000);}
-            )
+        if (Name && Message) {
+            const text = [
+                "Hola, quiero solicitar el diagnóstico de seguridad gratuito.",
+                `Nombre: ${Name}`,
+                Mail && `Correo: ${Mail}`,
+                `Mensaje: ${Message}`,
+            ].filter(Boolean).join("\n");
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+            setSuccess(true);
         } else {
             setError(true);
             setTimeout(() => {
@@ -70,7 +69,7 @@ export default function ContactDefault({ ActiveIndex }) {
                                 <li>
                                     <div className="list_inner">
                                         <i className="icon-mobile"></i>
-                                        <span><a href="https://wa.me/573195899614?text=Hola%2C%20quiero%20solicitar%20el%20diagn%C3%B3stico%20de%20seguridad%20gratuito">+57 319 589 96 14 </a></span>
+                                        <span><a href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hola, quiero solicitar el diagnóstico de seguridad gratuito")}`}>+57 319 589 96 14 </a></span>
                                     </div>
                                 </li>
                             </ul>
@@ -82,18 +81,18 @@ export default function ContactDefault({ ActiveIndex }) {
                                     <form className="contact_form" onSubmit={(e) => onSubmit(e)}>
                                         <div
                                             className="returnmessage"
-                                            data-success="Your message has been received, we will contact you soon."
+                                            data-success="Abrimos WhatsApp con tu mensaje listo."
                                             style={{ display: success ? "block" : "none" }}
                                         >
                                             <span className="contact_success">
-                                                Tu mensaje ha sido recibido, te contactaremos pronto.
+                                                Abrimos WhatsApp con tu mensaje listo. Solo tienes que enviarlo.
                                             </span>
                                         </div>
                                         <div
                                             className="empty_notice"
                                             style={{ display: error ? "block" : "none" }}
                                         >
-                                            <span>¡Por favor llena los campos requeridos!</span>
+                                            <span>Escribe tu nombre y tu mensaje para continuar.</span>
                                         </div>
                                         {/* */}
 
@@ -126,7 +125,7 @@ export default function ContactDefault({ ActiveIndex }) {
                                                         name="Mail"
                                                         id="email"
                                                         type="email"
-                                                        placeholder="Correo"
+                                                        placeholder="Correo (opcional)"
                                                     />
                                                 </li>
                                                 <li
@@ -149,7 +148,7 @@ export default function ContactDefault({ ActiveIndex }) {
                                                     className='a'
                                                     type="submit"
                                                     id="send_message"
-                                                    value="Solicitar diagnóstico gratuito"
+                                                    value="Enviar por WhatsApp"
                                                 />
                                             </div>
                                         </div>
