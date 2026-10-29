@@ -73,7 +73,10 @@ export default function Service({ ActiveIndex }) {
                 closeTimeoutMS={300}
                 openTimeoutMS={300}
             >
-                <div className="cavani_tm_modalbox opened">
+                <div
+                    className="cavani_tm_modalbox opened"
+                    onClick={(e) => { if (e.target === e.currentTarget) setIsOpen(false); }}
+                >
                     <div className="box_inner">
                         <div className="close">
                             <button type="button" aria-label="Cerrar" onClick={() => setIsOpen(false)}>

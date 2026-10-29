@@ -22,8 +22,10 @@ const AuthorDefault = dynamic(
 
 export default function Home() {
     const [ActiveIndex, setActiveIndex] = useState(0);
+    const [navCount, setNavCount] = useState(0);
     const handleOnClick = (index) => {
       setActiveIndex(index);
+      setNavCount((count) => count + 1);
       setToggled(false);
       const item = navItems.find((n) => n.index === index);
       if (item) window.history.replaceState(null, "", `#${item.id}`);
@@ -62,7 +64,7 @@ export default function Home() {
           />
           {/* <!-- MAINPART --> */}
           <div className="cavani_tm_mainpart">
-            <AuthorDefault />
+            <AuthorDefault replay={navCount} />
             <main className="main_content" id="contenido" tabIndex={-1}>
               <HomeDefault
                 ActiveIndex={ActiveIndex}
