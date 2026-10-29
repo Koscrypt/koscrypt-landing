@@ -8,13 +8,13 @@
       }
     },
     "color": {
-      "value": "#E8E8E8"
+      "value": "#8a93a6"
     },
     "shape": {
       "type": "circle",
       "stroke": {
         "width": 0,
-        "color": "#E8E8E8"
+        "color": "#8a93a6"
       },
       "polygon": {
         "nb_sides": 5
@@ -48,7 +48,7 @@
     "line_linked": {
       "enable": true,
       "distance": 150,
-      "color": "#888",
+      "color": "#9aa4b5",
       "opacity": 0.4,
       "width": 1
     },

@@ -1,30 +1,33 @@
 import React from 'react'
-import Link from 'next/link'
+import navItems from './nav-items'
 
 export default function Header({ handleOnClick, ActiveIndex }) {
 
     return (
         <div>
-            {/* HEADER */}
-            <div className="cavani_tm_header">
+            <header className="cavani_tm_header">
                 <div className="logo">
                     {// eslint-disable-next-line @next/next/no-html-link-for-pages
-                        <a href="/"><img src="img/logo/dark.png" alt="Koscrypt" /></a>
+                        <a href="/" aria-label="Koscrypt, ir al inicio"><img src="img/logo/dark.png" alt="Koscrypt" /></a>
                     }
                 </div>
-                <div className="menu">
+                <nav className="menu" aria-label="Principal">
                     <ul className="transition_link">
-                        <li onClick={() => handleOnClick(0)}><a className={ActiveIndex === 0 ? "active" : ""}>Inicio</a></li>
-                        <li onClick={() => handleOnClick(1)}><a className={ActiveIndex === 1 ? "active" : ""}>Nosotros</a></li>
-                        <li onClick={() => handleOnClick(7)}><a className={ActiveIndex === 7 ? "active" : ""}>Servicios</a></li>
-                        <li onClick={() => handleOnClick(3)}><a className={ActiveIndex === 3 ? "active" : ""}>Noticias</a></li>
-                        <li onClick={() => handleOnClick(4)}><a className={ActiveIndex === 4 ? "active" : ""}>Contacto</a></li>
+                        {navItems.map((item) => (
+                            <li key={item.id}>
+                                <a
+                                    href={`#${item.id}`}
+                                    className={ActiveIndex === item.index ? "active" : ""}
+                                    aria-current={ActiveIndex === item.index ? "true" : undefined}
+                                    onClick={(e) => { e.preventDefault(); handleOnClick(item.index); }}
+                                >
+                                    {item.label}
+                                </a>
+                            </li>
+                        ))}
                     </ul>
-                    {/* <span className="ccc" /> */}
-                </div>
-            </div>
-            {/* /HEADER */}
-
+                </nav>
+            </header>
         </div>
     )
 }

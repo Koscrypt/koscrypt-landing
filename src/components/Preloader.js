@@ -27,7 +27,7 @@ const Preloader = () => {
 
   return (
     <Fragment>
-      <div id="preloader">
+      <div id="preloader" aria-hidden="true">
         <div className="loader_line" />
       </div>
     </Fragment>

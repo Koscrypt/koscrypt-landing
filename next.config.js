@@ -3,7 +3,6 @@
 module.exports = {
   trailingSlash: true,
   reactStrictMode: true,
-  swcMinify: true,
 
   async headers() {
     return [

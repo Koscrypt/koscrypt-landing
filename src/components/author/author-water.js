@@ -1,8 +1,10 @@
 import "particles.js/particles";
-import json from '../../../node_modules/particles.js/package.json'
 import React, { useEffect } from "react";
+
 export default function AuthorDefault() {
   useEffect(() => {
+    // Skip the floating particles for people who ask for less motion
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const particlesJS = window.particlesJS;
     particlesJS.load("particles-js", "particlesConfig.json", function () {
     });
@@ -10,11 +12,10 @@ export default function AuthorDefault() {
 
   return (
     <>
-      <div className="author_image">
+      <div className="author_image" aria-hidden="true">
         <div
           className="main"
-          data-img-url="img/about/5.png"
-          style={{ backgroundImage: `url(img/about/5.png)` }}
+          style={{ backgroundImage: `url(img/about/hero-lock.svg)` }}
         ></div>
         <div className="particle_wrapper">
           <div id="particles-js" />

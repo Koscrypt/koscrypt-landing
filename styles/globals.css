@@ -19,3 +19,36 @@
   width: 100%;
   transition: width 3s;
 } */
+
+.cavani_tm_contact .free_assessment {
+  width: 100%;
+  clear: both;
+  float: left;
+  margin-top: 50px;
+  padding: 32px;
+  background-color: #333;
+  color: #fff;
+}
+.cavani_tm_contact .free_assessment h3 {
+  font-family: poppins;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #fff;
+  margin-bottom: 12px;
+}
+.cavani_tm_contact .free_assessment p {
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0;
+}
+.cavani_tm_contact .free_assessment + .short_info {
+  margin-top: 40px;
+}
+@media (max-width: 768px) {
+  .cavani_tm_contact .free_assessment {
+    padding: 24px 20px;
+  }
+  .cavani_tm_contact .free_assessment h3 {
+    font-size: 19px;
+  }
+}

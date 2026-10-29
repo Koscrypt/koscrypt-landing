@@ -5,31 +5,31 @@ import { ZoomTextAnimation } from "../AnimationText";
 export default function HomeDefault({ ActiveIndex, handleOnClick }) {
   return (
     <div>
-      {/* <!-- HOME --> */}
-      <div
+      <section
         className={
           ActiveIndex === 0
             ? "cavani_tm_section active animated bounceIn"
             : "cavani_tm_section active hidden animated"
         }
-        id="home_"
+        id="inicio"
+        aria-labelledby="inicio-titulo"
       >
         <div className="cavani_tm_home">
           <div className="content">
-            <h3 className="name">Koscrypt</h3>
-            <span className="line"></span>
-            <h3 className="job">
-              <ZoomTextAnimation />
-            </h3>
+            <h1 className="name" id="inicio-titulo">Koscrypt</h1>
+            <span className="line" aria-hidden="true"></span>
+            <p className="job">
+              <span className="sr-only">Ciberseguridad orientada a IA y guiada por IA para empresas en Colombia</span>
+              <span aria-hidden="true"><ZoomTextAnimation /></span>
+            </p>
             <div className="cavani_tm_button transition_link">
-              <Link href="#contact">
-                <a onClick={() => handleOnClick(4)}>Contactanos</a>
+              <Link href="#contacto" onClick={() => handleOnClick(4)}>
+                Solicita tu diagnóstico gratis
               </Link>
             </div>
           </div>
         </div>
-      </div>
-      {/* <!-- HOME --> */}
+      </section>
     </div>
   );
 }
