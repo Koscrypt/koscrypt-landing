@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { customCursor } from '../../plugin/plugin';
-import emailjs from 'emailjs-com';
+import emailjs from '@emailjs/browser';
 import ApiKey from '../../services/email'
 
 export default function ContactDefault({ ActiveIndex }) {

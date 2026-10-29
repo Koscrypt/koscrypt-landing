@@ -22,8 +22,8 @@ export default function HomeDefault({ ActiveIndex, handleOnClick }) {
               <ZoomTextAnimation />
             </h3>
             <div className="cavani_tm_button transition_link">
-              <Link href="#contact">
-                <a onClick={() => handleOnClick(4)}>Contactanos</a>
+              <Link href="#contact" onClick={() => handleOnClick(4)}>
+                Contactanos
               </Link>
             </div>
           </div>
