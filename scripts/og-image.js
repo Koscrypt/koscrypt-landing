@@ -1,17 +1,17 @@
-// Builds the social share image (1200x630) and the apple touch icon from the PCB city illustration.
+// Builds the social share image (1200x630) and the apple touch icon from the hero illustration.
 // Usage: node scripts/og-image.js
 const fs = require("fs");
 const path = require("path");
 const sharp = require("sharp");
 
 const root = path.join(__dirname, "..");
-const city = fs.readFileSync(path.join(root, "public/img/about/pcb-city.svg"));
+const hero = fs.readFileSync(path.join(root, "public/img/about/hero-lock.svg"));
 
 const roundedMask = (w, h, r) =>
   Buffer.from(`<svg width="${w}" height="${h}"><rect width="${w}" height="${h}" rx="${r}" ry="${r}"/></svg>`);
 
-async function cityPanel(w, h, r) {
-  const art = await sharp(city, { density: 220 }).resize(w, h, { fit: "cover" }).png().toBuffer();
+async function heroPanel(w, h, r) {
+  const art = await sharp(hero, { density: 220 }).resize(w, h, { fit: "cover" }).png().toBuffer();
   return sharp(art).composite([{ input: roundedMask(w, h, r), blend: "dest-in" }]).png().toBuffer();
 }
 
@@ -37,7 +37,7 @@ async function ogImage() {
   <text x="755" y="486" text-anchor="middle" font-family="${font}" font-size="28" font-weight="600" fill="#ffffff">Diagnóstico de seguridad gratis</text>
   <text x="520" y="572" font-family="${font}" font-size="26" fill="#5a6375">koscrypt.com · Bogotá, Colombia</text>
 </svg>`;
-  const art = await cityPanel(panel.w, panel.h, panel.r);
+  const art = await heroPanel(panel.w, panel.h, panel.r);
   await sharp(Buffer.from(base))
     .composite([{ input: art, left: panel.x, top: panel.y }])
     .png({ compressionLevel: 9 })
@@ -45,7 +45,7 @@ async function ogImage() {
 }
 
 async function touchIcon() {
-  const art = await sharp(city, { density: 220 }).resize(180, 180, { fit: "cover", position: "centre" }).png().toBuffer();
+  const art = await sharp(hero, { density: 220 }).resize(180, 180, { fit: "cover", position: "attention" }).png().toBuffer();
   await sharp(art).png({ compressionLevel: 9 }).toFile(path.join(root, "public/img/apple-touch-icon.png"));
 }
 

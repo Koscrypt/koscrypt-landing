@@ -15,7 +15,7 @@ export default function AuthorDefault() {
       <div className="author_image" aria-hidden="true">
         <div
           className="main"
-          style={{ backgroundImage: `url(img/about/pcb-city.svg)` }}
+          style={{ backgroundImage: `url(img/about/hero-lock.svg)` }}
         ></div>
         <div className="particle_wrapper">
           <div id="particles-js" />
