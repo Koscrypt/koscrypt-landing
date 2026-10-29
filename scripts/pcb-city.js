@@ -2,171 +2,234 @@
 // Usage: node scripts/pcb-city.js public/img/about/pcb-city.svg
 const fs = require("fs");
 
-const W = 800, H = 1280;
-const N = 10;               // board cells per side
-const S = 48;               // cell size
+const N = 12;               // board cells per side
+const S = 40;               // cell size
 const A = S * 0.866, B = S * 0.5;
-const CX = W / 2, CY = 600;
+const CX = 400, CY = 560;
+const VIEW = "130 150 540 864";
 
-let seed = 7;
+let seed = 11;
 const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
 const P = (x, y, z = 0) => [CX + (x - y) * A, CY + (x + y) * B - z];
-const pt = (p) => `${p[0].toFixed(1)},${p[1].toFixed(1)}`;
+const f = (n) => n.toFixed(1);
+const pt = (p) => `${f(p[0])},${f(p[1])}`;
 const poly = (pts, attrs) => `<polygon points="${pts.map(pt).join(" ")}" ${attrs}/>`;
-const line = (p, q, attrs) => `<line x1="${p[0].toFixed(1)}" y1="${p[1].toFixed(1)}" x2="${q[0].toFixed(1)}" y2="${q[1].toFixed(1)}" ${attrs}/>`;
+const line = (p, q, attrs) => `<line x1="${f(p[0])}" y1="${f(p[1])}" x2="${f(q[0])}" y2="${f(q[1])}" ${attrs}/>`;
+const path = (pts, attrs) => `<path d="M${pts.map(pt).join(" L")}" ${attrs}/>`;
 
-const out = [];
+const board = [];
+const glow = [];
+const city = [];
 
-// Board slab
-const T = 16;
-out.push(poly([P(0, N), P(N, N), [P(N, N)[0], P(N, N)[1] + T], [P(0, N)[0], P(0, N)[1] + T]], 'fill="#151920"'));
-out.push(poly([P(N, 0), P(N, N), [P(N, N)[0], P(N, N)[1] + T], [P(N, 0)[0], P(N, 0)[1] + T]], 'fill="#0f1217"'));
-out.push(poly([P(0, 0), P(N, 0), P(N, N), P(0, N)], 'fill="url(#board)"'));
-
-// Fine grid on the board
-for (let i = 1; i < N; i++) {
-  out.push(line(P(i, 0), P(i, N), 'class="grid"'));
-  out.push(line(P(0, i), P(N, i), 'class="grid"'));
+// --- Board -------------------------------------------------------------
+const T = 18;
+board.push(poly([P(0, N), P(N, N), [P(N, N)[0], P(N, N)[1] + T], [P(0, N)[0], P(0, N)[1] + T]], 'fill="#12151b"'));
+board.push(poly([P(N, 0), P(N, N), [P(N, N)[0], P(N, N)[1] + T], [P(N, 0)[0], P(N, 0)[1] + T]], 'fill="#0c0e12"'));
+board.push(poly([P(0, 0), P(N, 0), P(N, N), P(0, N)], 'fill="url(#board)"'));
+for (let i = 0.5; i < N; i += 0.5) {
+  board.push(line(P(i, 0), P(i, N), 'class="grid"'));
+  board.push(line(P(0, i), P(N, i), 'class="grid"'));
 }
 
-// Towers (chips) on a sparse layout
-const towers = [];
-const taken = new Set();
-const layout = [
-  [1, 1, 1.4, 1.2], [3.2, 0.8, 1.2, 1.6], [5.6, 1, 1.6, 1.2], [7.8, 1.2, 1.2, 1.2],
-  [1.2, 3.4, 1.2, 1.4], [3.4, 3.2, 1.8, 1.8], [6, 3.4, 1.2, 1.2], [7.8, 3.6, 1.4, 1.6],
-  [1, 6, 1.6, 1.2], [3.6, 6, 1.2, 1.4], [5.6, 5.8, 1.4, 1.8], [8, 6.4, 1.2, 1.2],
-  [1.6, 8.2, 1.2, 1], [4, 8.2, 1.4, 1], [6.4, 8.4, 1, 1], [8.2, 8.4, 1, 0.9],
-];
-for (const [x, y, w, d] of layout) {
-  const cx = x + w / 2, cy = y + d / 2;
-  const centrality = 1 - Math.hypot(cx - N * 0.45, cy - N * 0.4) / (N * 0.75);
-  const back = 1 - (cx + cy) / (2 * N);
+// --- Streets: buses of parallel traces between 3x3 blocks --------------
+const streets = [3, 6, 9];
+const bus = [-0.36, -0.18, 0, 0.18, 0.36];
+for (const s of streets) {
+  for (const o of bus) {
+    const xs = [P(s + o, 0), P(s + o, N)];
+    const ys = [P(0, s + o), P(N, s + o)];
+    board.push(line(xs[0], xs[1], 'class="trace"'));
+    board.push(line(ys[0], ys[1], 'class="trace"'));
+  }
+  // Pulses travel along a few lanes of each bus
+  for (const o of [-0.18, 0.18]) {
+    const d1 = rnd() * 5, d2 = rnd() * 5;
+    for (const c of ["pulse pulse--halo", "pulse"]) {
+      glow.push(path([P(s + o, 0), P(s + o, N)], `class="${c}" style="animation-delay:-${f(d1)}s"`));
+      glow.push(path([P(0, s + o), P(N, s + o)], `class="${c}" style="animation-delay:-${f(d2)}s"`));
+    }
+  }
+}
+// Vias and SMD parts along the streets
+for (const s of streets) {
+  for (let t = 0.6; t < N; t += 1.1 + rnd()) {
+    const o = bus[Math.floor(rnd() * bus.length)];
+    const [vx, vy] = P(s + o, t);
+    board.push(`<ellipse cx="${f(vx)}" cy="${f(vy)}" rx="3.6" ry="2.1" class="via"/>`);
+    const [hx, hy] = P(t, s + o);
+    board.push(`<ellipse cx="${f(hx)}" cy="${f(hy)}" rx="3.6" ry="2.1" class="via"/>`);
+    if (rnd() > 0.5) {
+      const c = s + 0.5 + rnd() * 0.3;
+      const q = t + 0.3;
+      board.push(poly([P(c, q), P(c + 0.25, q), P(c + 0.25, q + 0.12), P(c, q + 0.12)], 'class="smd"'));
+      board.push(poly([P(c, q), P(c + 0.06, q), P(c + 0.06, q + 0.12), P(c, q + 0.12)], 'class="smd-end"'));
+      board.push(poly([P(c + 0.19, q), P(c + 0.25, q), P(c + 0.25, q + 0.12), P(c + 0.19, q + 0.12)], 'class="smd-end"'));
+    }
+  }
+}
+
+// --- Buildings ---------------------------------------------------------
+const lots = [];
+const blocks = [0, 3, 6, 9];
+for (const bx of blocks) {
+  for (const by of blocks) {
+    const x0 = bx + 0.55, y0 = by + 0.55, x1 = bx + 2.45, y1 = by + 2.45;
+    const split = rnd();
+    if (split < 0.4) {
+      lots.push([x0, y0, x1, y1]);
+    } else if (split < 0.7) {
+      const m = x0 + (x1 - x0) * (0.45 + rnd() * 0.1);
+      lots.push([x0, y0, m - 0.12, y1], [m + 0.12, y0, x1, y1]);
+    } else {
+      const mx = (x0 + x1) / 2, my = (y0 + y1) / 2;
+      lots.push([x0, y0, mx - 0.1, my - 0.1], [mx + 0.1, y0, x1, my - 0.1], [x0, my + 0.1, mx - 0.1, y1], [mx + 0.1, my + 0.1, x1, y1]);
+    }
+  }
+}
+
+const buildings = lots.map(([x0, y0, x1, y1]) => {
+  const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+  const dist = Math.hypot(cx - N * 0.42, cy - N * 0.38) / (N * 0.7);
+  const core = Math.max(0, 1 - dist);
   const r = rnd();
-  const c = Math.max(0, centrality);
-  const h = r < 0.4
-    ? 22 + rnd() * 26                        // flat chip
-    : r < 0.8
-      ? 70 + c * 70 + back * 40 + rnd() * 40 // mid-rise
-      : 190 + c * 110 + back * 50 + rnd() * 40; // tower
-  towers.push({ x0: x, y0: y, x1: x + w, y1: y + d, h, spire: h > 220 && rnd() > 0.3 });
-  taken.add(`${Math.round(cx)},${Math.round(cy)}`);
-}
-
-// Traces: axis-aligned routes on half-cell lanes between towers
-const traces = [];
-const lanes = [0.5, 2.6, 4.9, 7.3, 9.5];
-for (let k = 0; k < 20; k++) {
-  const horizontal = k % 2 === 0;
-  const lane = lanes[Math.floor(rnd() * lanes.length)] + (rnd() > 0.5 ? 0.15 : -0.15);
-  const start = rnd() * 3, end = N - rnd() * 3;
-  const jog = start + (end - start) * (0.3 + rnd() * 0.4);
-  const shift = (rnd() > 0.5 ? 1 : -1) * (0.4 + rnd() * 0.5);
-  const pts = horizontal
-    ? [[start, lane], [jog, lane], [jog + Math.abs(shift), lane + shift], [end, lane + shift]]
-    : [[lane, start], [lane, jog], [lane + shift, jog + Math.abs(shift)], [lane + shift, end]];
-  traces.push(pts.map(([x, y]) => [Math.min(Math.max(x, 0.15), N - 0.15), Math.min(Math.max(y, 0.15), N - 0.15)]));
-}
-traces.forEach((t, i) => {
-  const d = "M" + t.map((p) => pt(P(p[0], p[1]))).join(" L");
-  out.push(`<path d="${d}" class="trace"/>`);
-  if (i % 2 === 0) out.push(`<path d="${d}" class="pulse" style="animation-delay:${(i * 0.7).toFixed(1)}s"/>`);
-  for (const p of [t[0], t[t.length - 1]]) {
-    const [vx, vy] = P(p[0], p[1]);
-    out.push(`<ellipse cx="${vx.toFixed(1)}" cy="${vy.toFixed(1)}" rx="5" ry="2.9" class="via"/>`);
-  }
+  let h;
+  if (core < 0.25 && r < 0.55) h = 16 + rnd() * 14;           // flat chip
+  else h = 40 + Math.pow(core, 1.6) * 520 + rnd() * 70 * core + rnd() * 30;
+  return { x0, y0, x1, y1, h, lit: rnd(), spire: h > 330 && rnd() > 0.35 };
 });
+buildings.sort((a, b) => a.x1 + a.y1 - (b.x1 + b.y1));
 
-// Draw towers back to front
-towers.sort((a, b) => a.x1 + a.y1 - (b.x1 + b.y1));
-for (const t of towers) {
-  const { x0, y0, x1, y1, h } = t;
+for (const b of buildings) {
+  const { x0, y0, x1, y1, h } = b;
+  const isChip = h < 40;
 
-  // Chip pins on the board around the base
-  for (let x = x0 + 0.15; x < x1 - 0.05; x += 0.2) {
-    out.push(line(P(x, y1), P(x, y1 + 0.18), 'class="pin"'));
+  // Pins around the base
+  const pinLen = isChip ? 0.16 : 0.1;
+  for (let x = x0 + 0.1; x < x1 - 0.04; x += isChip ? 0.14 : 0.2) city.push(line(P(x, y1), P(x, y1 + pinLen), 'class="pin"'));
+  for (let y = y0 + 0.1; y < y1 - 0.04; y += isChip ? 0.14 : 0.2) city.push(line(P(x1, y), P(x1 + pinLen, y), 'class="pin"'));
+
+  // Faces
+  city.push(poly([P(x0, y1), P(x1, y1), P(x1, y1, h), P(x0, y1, h)], 'fill="url(#faceL)"'));
+  city.push(poly([P(x1, y0), P(x1, y1), P(x1, y1, h), P(x1, y0, h)], 'fill="url(#faceR)"'));
+
+  if (!isChip) {
+    // Glass reflection band on the left face
+    const g0 = x0 + (x1 - x0) * 0.62, g1 = x0 + (x1 - x0) * 0.78;
+    city.push(poly([P(g0, y1, 0), P(g1, y1, 0), P(g1, y1, h), P(g0, y1, h)], 'class="sheen"'));
+
+    // Window rows with some lit segments
+    for (let z = 14; z < h - 10; z += 11) {
+      city.push(line(P(x0 + 0.05, y1, z), P(x1 - 0.05, y1, z), 'class="row rowL"'));
+      city.push(line(P(x1, y0 + 0.05, z), P(x1, y1 - 0.05, z), 'class="row rowR"'));
+      if (rnd() < 0.18 + b.lit * 0.25) {
+        const a = x0 + rnd() * (x1 - x0) * 0.6, len = 0.15 + rnd() * 0.5;
+        city.push(line(P(a, y1, z), P(Math.min(a + len, x1 - 0.05), y1, z), 'class="window"'));
+      }
+      if (rnd() < 0.1 + b.lit * 0.2) {
+        const a = y0 + rnd() * (y1 - y0) * 0.6, len = 0.15 + rnd() * 0.5;
+        city.push(line(P(x1, a, z), P(x1, Math.min(a + len, y1 - 0.05), z), 'class="window window--dim"'));
+      }
+    }
+  } else {
+    // Die marking on top of flat chips
+    const m = 0.28;
+    city.push(poly([P(x0, y0, h), P(x1, y0, h), P(x1, y1, h), P(x0, y1, h)], 'fill="#2a3039"'));
+    city.push(poly([P(x0 + m, y0 + m, h), P(x1 - m, y0 + m, h), P(x1 - m, y1 - m, h), P(x0 + m, y1 - m, h)], 'class="die"'));
+    const [dx, dy] = P(x0 + m + 0.15, y0 + m + 0.15, h);
+    city.push(`<ellipse cx="${f(dx)}" cy="${f(dy)}" rx="2.4" ry="1.4" fill="#7c8796"/>`);
   }
-  for (let y = y0 + 0.15; y < y1 - 0.05; y += 0.2) {
-    out.push(line(P(x1, y), P(x1 + 0.18, y), 'class="pin"'));
+
+  if (!isChip) {
+    city.push(poly([P(x0, y0, h), P(x1, y0, h), P(x1, y1, h), P(x0, y1, h)], 'fill="url(#roof)"'));
+    // Rooftop equipment
+    const ex = x0 + (x1 - x0) * 0.25, ey = y0 + (y1 - y0) * 0.25;
+    const ew = (x1 - x0) * 0.35, ed = (y1 - y0) * 0.35, eh = 8;
+    city.push(poly([P(ex, ey + ed, h), P(ex + ew, ey + ed, h), P(ex + ew, ey + ed, h + eh), P(ex, ey + ed, h + eh)], 'fill="#3a424e"'));
+    city.push(poly([P(ex + ew, ey, h), P(ex + ew, ey + ed, h), P(ex + ew, ey + ed, h + eh), P(ex + ew, ey, h + eh)], 'fill="#252a32"'));
+    city.push(poly([P(ex, ey, h + eh), P(ex + ew, ey, h + eh), P(ex + ew, ey + ed, h + eh), P(ex, ey + ed, h + eh)], 'fill="#565f6c"'));
   }
 
-  // Faces: left-front (y = y1), right-front (x = x1), top
-  out.push(poly([P(x0, y1), P(x1, y1), P(x1, y1, h), P(x0, y1, h)], 'fill="url(#faceL)"'));
-  out.push(poly([P(x1, y0), P(x1, y1), P(x1, y1, h), P(x1, y0, h)], 'fill="url(#faceR)"'));
-
-  // Vertical fins
-  for (let x = x0 + 0.12; x < x1; x += 0.12) out.push(line(P(x, y1, 4), P(x, y1, h - 4), 'class="finL"'));
-  for (let y = y0 + 0.12; y < y1; y += 0.12) out.push(line(P(x1, y, 4), P(x1, y, h - 4), 'class="finR"'));
-
-  // Floor bands
-  for (let z = 40; z < h - 20; z += 46) {
-    out.push(`<polyline points="${[P(x0, y1, z), P(x1, y1, z), P(x1, y0, z)].map(pt).join(" ")}" class="band"/>`);
-  }
-
-  out.push(poly([P(x0, y0, h), P(x1, y0, h), P(x1, y1, h), P(x0, y1, h)], 'fill="#3a424f"'));
-  // Heat spreader on top
-  const m = 0.2;
-  out.push(poly([P(x0 + m, y0 + m, h), P(x1 - m, y0 + m, h), P(x1 - m, y1 - m, h), P(x0 + m, y1 - m, h)], 'class="spreader"'));
   // Lit edges
-  out.push(`<polyline points="${[P(x0, y1, h), P(x1, y1, h), P(x1, y0, h)].map(pt).join(" ")}" class="edge"/>`);
-  out.push(line(P(x1, y1, 0), P(x1, y1, h), 'class="edge edge--soft"'));
+  city.push(`<polyline points="${[P(x0, y1, h), P(x1, y1, h), P(x1, y0, h)].map(pt).join(" ")}" class="edge"/>`);
+  city.push(line(P(x1, y1, 0), P(x1, y1, h), 'class="edge edge--corner"'));
 
-  if (t.spire) {
+  if (b.spire) {
     const [sx, sy] = P((x0 + x1) / 2, (y0 + y1) / 2, h);
-    out.push(`<line x1="${sx.toFixed(1)}" y1="${sy.toFixed(1)}" x2="${sx.toFixed(1)}" y2="${(sy - 70).toFixed(1)}" class="spire"/>`);
-    out.push(`<circle cx="${sx.toFixed(1)}" cy="${(sy - 72).toFixed(1)}" r="3" class="beacon"/>`);
+    city.push(`<line x1="${f(sx)}" y1="${f(sy)}" x2="${f(sx)}" y2="${f(sy - 80)}" class="spire"/>`);
+    city.push(`<circle cx="${f(sx)}" cy="${f(sy - 82)}" r="3.2" class="beacon" style="animation-delay:-${f(rnd() * 3)}s"/>`);
   }
 }
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="120 200 560 896" preserveAspectRatio="xMidYMid slice">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${VIEW}" preserveAspectRatio="xMidYMid slice">
 <defs>
-  <radialGradient id="sky" cx="50%" cy="22%" r="85%">
-    <stop offset="0" stop-color="#3b4350"/>
-    <stop offset=".55" stop-color="#1d2128"/>
-    <stop offset="1" stop-color="#101318"/>
+  <radialGradient id="sky" cx="50%" cy="10%" r="95%">
+    <stop offset="0" stop-color="#4a5361"/>
+    <stop offset=".45" stop-color="#1f242c"/>
+    <stop offset="1" stop-color="#0b0d11"/>
   </radialGradient>
-  <radialGradient id="haze" cx="50%" cy="8%" r="55%">
-    <stop offset="0" stop-color="#e9eef6" stop-opacity=".55"/>
-    <stop offset="1" stop-color="#e9eef6" stop-opacity="0"/>
+  <radialGradient id="haze" cx="50%" cy="0%" r="70%">
+    <stop offset="0" stop-color="#f2f6fb" stop-opacity=".7"/>
+    <stop offset=".6" stop-color="#f2f6fb" stop-opacity=".08"/>
+    <stop offset="1" stop-color="#f2f6fb" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="bounce" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#6fc3ff" stop-opacity=".28"/>
+    <stop offset="1" stop-color="#6fc3ff" stop-opacity="0"/>
   </radialGradient>
   <linearGradient id="board" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#262c35"/>
-    <stop offset="1" stop-color="#1b2027"/>
+    <stop offset="1" stop-color="#171b21"/>
   </linearGradient>
   <linearGradient id="faceL" x1="0" y1="1" x2="0" y2="0">
-    <stop offset="0" stop-color="#232830"/>
-    <stop offset="1" stop-color="#4a5361"/>
+    <stop offset="0" stop-color="#191d23"/>
+    <stop offset=".6" stop-color="#3b4350"/>
+    <stop offset="1" stop-color="#6b7686"/>
   </linearGradient>
   <linearGradient id="faceR" x1="0" y1="1" x2="0" y2="0">
-    <stop offset="0" stop-color="#16191f"/>
-    <stop offset="1" stop-color="#2c323c"/>
+    <stop offset="0" stop-color="#0f1115"/>
+    <stop offset="1" stop-color="#2b313b"/>
+  </linearGradient>
+  <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#6d7888"/>
+    <stop offset="1" stop-color="#3d4551"/>
   </linearGradient>
 </defs>
 <style>
-  .grid { stroke: #2f3641; stroke-width: 1; }
-  .trace { fill: none; stroke: #47505e; stroke-width: 2.2; stroke-linejoin: round; }
-  .pulse { fill: none; stroke: #a8dcff; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 60 480; animation: run 6s linear infinite; filter: drop-shadow(0 0 6px #7cc4ff); }
-  .via { fill: #1b2027; stroke: #8a95a6; stroke-width: 1.4; }
-  .pin { stroke: #6b7584; stroke-width: 1.6; }
-  .finL { stroke: #5b6574; stroke-width: 1; opacity: .55; }
-  .finR { stroke: #3a414c; stroke-width: 1; opacity: .7; }
-  .band { fill: none; stroke: #0f1216; stroke-width: 1.4; opacity: .55; }
-  .spreader { fill: #2a3039; stroke: #59626f; stroke-width: 1; }
-  .edge { fill: none; stroke: #c9d6e6; stroke-width: 1.4; opacity: .75; }
-  .edge--soft { opacity: .3; }
-  .spire { stroke: #8a95a6; stroke-width: 2; }
-  .beacon { fill: #a8dcff; animation: blink 3s ease-in-out infinite; }
-  @keyframes run { from { stroke-dashoffset: 546; } to { stroke-dashoffset: 0; } }
-  @keyframes blink { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+  .grid { stroke: #2a313b; stroke-width: .6; }
+  .trace { stroke: #3f4855; stroke-width: 1.6; }
+  .via { fill: #14171c; stroke: #9aa6b6; stroke-width: 1.1; }
+  .smd { fill: #2c323b; }
+  .smd-end { fill: #a9b4c2; }
+  .pin { stroke: #8a95a5; stroke-width: 1.4; }
+  .sheen { fill: #ffffff; opacity: .06; }
+  .row { stroke-width: 1; }
+  .rowL { stroke: #11141a; opacity: .5; }
+  .rowR { stroke: #07080b; opacity: .5; }
+  .die { fill: #1d2229; stroke: #4c5562; stroke-width: 1; }
+  .edge { fill: none; stroke: #dfe8f3; stroke-width: 1.2; opacity: .7; }
+  .edge--corner { opacity: .22; }
+  .spire { stroke: #9aa6b6; stroke-width: 1.6; }
+  .pulse--halo { stroke: #6fc3ff; stroke-width: 9; opacity: .25; }
+  .window { stroke: #8fd3ff; stroke-width: 1.6; opacity: .85; stroke-linecap: round; }
+  .window--dim { opacity: .45; }
+  .pulse { fill: none; stroke: #b7e3ff; stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 46 700; animation: run 7s linear infinite; }
+  .beacon { fill: #b7e3ff; animation: blink 3s ease-in-out infinite; }
+  @keyframes run { from { stroke-dashoffset: 746; } to { stroke-dashoffset: 0; } }
+  @keyframes blink { 0%, 100% { opacity: .2; } 50% { opacity: 1; } }
   @media (prefers-reduced-motion: reduce) {
     .pulse, .beacon { animation: none; }
   }
 </style>
-<rect width="${W}" height="${H}" fill="url(#sky)"/>
-${out.join("\n")}
-<rect width="${W}" height="${H}" fill="url(#haze)"/>
+<rect x="0" y="0" width="800" height="1280" fill="url(#sky)"/>
+<ellipse cx="${CX}" cy="${CY + N * B}" rx="360" ry="220" fill="url(#bounce)"/>
+${board.join("\n")}
+<g class="glow">
+${glow.join("\n")}
+</g>
+${city.join("\n")}
+<rect x="0" y="0" width="800" height="1280" fill="url(#haze)"/>
 </svg>
 `;
 
 fs.writeFileSync(process.argv[2], svg);
-console.log("towers", towers.length, "traces", traces.length, "bytes", svg.length);
+console.log("buildings", buildings.length, "bytes", svg.length);
