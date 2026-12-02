@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -2 112 112" width="512" height="512" role="img" aria-label="Koscrypt">
+  <title>Koscrypt</title>
+  <defs>
+    <linearGradient id="ks-mark-steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b4bcc6"/>
+      <stop offset="0.28" stop-color="#6b737e"/>
+      <stop offset="0.52" stop-color="#2f343c"/>
+      <stop offset="0.74" stop-color="#565d68"/>
+      <stop offset="1" stop-color="#22262d"/>
+    </linearGradient>
+    <linearGradient id="ks-mark-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="ks-mark-sheen" cx="0.3" cy="0.25" r="0.6">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="ks-mark-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+    <mask id="ks-mark-cut" maskUnits="userSpaceOnUse" x="-10" y="-10" width="130" height="130">
+      <rect x="-10" y="-10" width="130" height="130" fill="#fff"/>
+      <rect x="48.4" y="-10" width="3.2" height="107" fill="#000"/>
+      <path d="M56.72514447439074 55 L126.72514447439073 -8.028283100848796 L126.72514447439073 118.0282831008488 Z" fill="#000"/>
+      <circle cx="50" cy="55" r="13.5" fill="#000"/>
+    </mask></defs>
+  
+  <g>
+    <g mask="url(#ks-mark-cut)">
+      <path d="M6 16 Q50 4 98 10 L95 58 C94 82 72 98 50 106 C28 98 6 82 6 58 Z" fill="url(#ks-mark-steel)"/>
+      <path d="M6 16 Q50 4 98 10 L95 58 C94 82 72 98 50 106 C28 98 6 82 6 58 Z" fill="url(#ks-mark-sheen)"/>
+      <path d="M6 16 Q50 4 98 10 L95 58 C94 82 72 98 50 106 C28 98 6 82 6 58 Z" fill="none" stroke="url(#ks-mark-rim)" stroke-width="1.6"/>
+    </g>
+    <path d="M41 11.8 L44.6 6 L47.6 6 L47.6 10.6 Z" fill="url(#ks-mark-steel)"/>
+    <path d="M52.4 6 L55.4 6 L59.2 11.4 L52.4 10.6 Z" fill="url(#ks-mark-steel)"/>
+    <path d="M43 96 L57 96 L57 103 L50 109 L43 103 Z" fill="#2a2f37" stroke="#7d8590" stroke-width="0.8"/>
+    <circle cx="50" cy="101.6" r="1.9" fill="#14171c" stroke="#5d6570" stroke-width="0.6"/>
+    <g filter="url(#ks-mark-glow)" opacity="0.9">
+      <circle cx="50" cy="55" r="8" fill="none" stroke="#ff2d4a" stroke-width="5"/>
+      <path d="M70.77 47.74 A22 22 0 0 1 70.77 62.26" fill="none" stroke="#ff2d4a" stroke-width="5"/><path d="M77.46 41.72 A30.5 30.5 0 0 1 77.46 68.28" fill="none" stroke="#ff2d4a" stroke-width="5"/><path d="M83.97 35.85 A39 39 0 0 1 83.97 74.15" fill="none" stroke="#ff2d4a" stroke-width="5"/>
+    </g>
+    <circle cx="50" cy="55" r="10.6" fill="#14171c"/>
+    <circle cx="50" cy="55" r="7.6" fill="none" stroke="#ff2d4a" stroke-width="3.6"/>
+    <path d="M70.77 47.74 A22 22 0 0 1 70.77 62.26" fill="none" stroke="#d0243c" stroke-width="4.2"/><path d="M77.46 41.72 A30.5 30.5 0 0 1 77.46 68.28" fill="none" stroke="#d0243c" stroke-width="4.2"/><path d="M83.97 35.85 A39 39 0 0 1 83.97 74.15" fill="none" stroke="#d0243c" stroke-width="4.2"/>
+  </g>
+</svg>

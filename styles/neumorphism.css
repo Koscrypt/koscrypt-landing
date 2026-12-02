@@ -40,13 +40,6 @@ body {
   background-color: var(--nm-muted);
 }
 
-/* The logo PNG has a white background; let it sit on the grey */
-.cavani_tm_header .logo img,
-.cavani_tm_topbar .logo img,
-.cavani_tm_mobile_menu .logo img {
-  mix-blend-mode: multiply;
-}
-
 /* Frame: header, side borders, footer and top bar blend into the background */
 .cavani_tm_header,
 .cavani_tm_footer,
