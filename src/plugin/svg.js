@@ -1,4 +1,9 @@
 import React from 'react'
+import { RiFlowChart } from 'react-icons/ri'
+
+export function SVG_Workflow() {
+  return <RiFlowChart className="svg replaced-svg" aria-hidden="true" />
+}
 
 export function CloseButton() {
   return (

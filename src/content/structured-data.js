@@ -49,10 +49,11 @@ export default function structuredData() {
           "Continuidad de negocio ISO 22301",
           "Gestión de riesgos ISO 31000",
           "Desarrollo de software seguro",
+          "Automatización de procesos con IA",
         ],
         hasOfferCatalog: {
           "@type": "OfferCatalog",
-          name: "Servicios de ciberseguridad y desarrollo",
+          name: "Servicios de ciberseguridad, automatización y desarrollo",
           itemListElement: services.map((service) => ({
             "@type": "Offer",
             itemOffered: {
