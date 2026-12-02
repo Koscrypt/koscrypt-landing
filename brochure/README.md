@@ -11,7 +11,7 @@ The folder sits outside `public/`, so the live site does not serve it.
 | `index.html` | Brochure source. Each `<section class="page">` is one A4 landscape page. Below 1180 px wide it becomes a responsive web page. |
 | `brochure.css` | Styles, with screen, mobile and print rules. |
 | `koscrypt-brochure.pdf` | Print-ready export, 297 × 210 mm, with clickable links. |
-| `assets/logo.png` | Logo used on every page. Replace this one file to change the logo everywhere. |
+| `assets/logo.svg` | Logo used on every page: a copy of `public/img/logo/koscrypt-logo-light.svg`, the dark wordmark for light backgrounds. Replace this one file to change the logo everywhere. |
 | `assets/hero-lock.svg` | Static copy of `public/img/about/hero-lock.svg` with the animation removed, for print. |
 | `assets/certs/` | Certification badges copied from `public/img/partners/`. |
 
