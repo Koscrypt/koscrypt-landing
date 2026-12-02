@@ -7,7 +7,7 @@ export default function TopBar({toggleTrueFalse, isToggled}) {
             <div className="cavani_tm_topbar">
                 <div className="topbar_inner">
                     <div className="logo">
-                        <a href="#inicio" aria-label="Koscrypt, ir al inicio"><img src="img/logo/dark.png" alt="Koscrypt" /></a>
+                        <a href="#inicio" aria-label="Koscrypt, ir al inicio"><img src="/img/logo/koscrypt-logo-light.svg" alt="Koscrypt" /></a>
                     </div>
                     <div className="trigger">
                         <button

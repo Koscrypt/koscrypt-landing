@@ -14,7 +14,7 @@ const site = {
   region: "Bogotá D.C.",
   country: "CO",
   ogImage: "/img/og-koscrypt.png",
-  logo: "/img/logo/dark.png",
+  logo: "/img/logo/koscrypt-logo-light.png",
   sameAs: [
     "https://github.com/koscrypt",
     "https://www.linkedin.com/company/koscrypt/",
