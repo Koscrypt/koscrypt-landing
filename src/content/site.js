@@ -5,7 +5,7 @@ const site = {
   url: "https://www.koscrypt.com",
   title: "Koscrypt: Ciberseguridad orientada a IA y guiada por IA",
   description:
-    "Encuentra y corrige tus riesgos de seguridad antes que los atacantes. Pentesting, auditorías y software seguro guiados por IA y validados por expertos certificados. Solicita tu diagnóstico gratuito.",
+    "Encuentra y corrige tus riesgos de seguridad antes que los atacantes. Pentesting, auditorías, automatizaciones y software seguro guiados por IA y validados por expertos certificados. Solicita tu diagnóstico gratuito.",
   email: "admin@koscrypt.com",
   phoneDisplay: "+57 319 589 96 14",
   phone: "+573195899614",

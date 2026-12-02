@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import Modal from 'react-modal';
-import { SVG_Custom1, SVG_Custom2, SVG_Custom3, SVG_Custom4, SVG_Custom6 } from '../../plugin/svg';
+import { SVG_Custom1, SVG_Custom2, SVG_Custom3, SVG_Custom4, SVG_Custom6, SVG_Workflow } from '../../plugin/svg';
 import services from '../../content/services';
 
 const icons = {
@@ -9,6 +9,7 @@ const icons = {
     custom3: SVG_Custom3,
     custom4: SVG_Custom4,
     custom6: SVG_Custom6,
+    workflow: SVG_Workflow,
 };
 
 export default function Service({ ActiveIndex }) {

@@ -45,6 +45,7 @@ export default function AboutDefault({ ActiveIndex }) {
                                     </div>
                                     <div className="list">
                                         <ul>
+                                            <li>Automatizaciones con IA</li>
                                             <li>Desarrollo como servicio</li>
                                             <li>Software a la medida</li>
                                             <li>Desarrollo móvil</li>

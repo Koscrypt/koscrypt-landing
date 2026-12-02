@@ -1,6 +1,15 @@
 // Service catalog shown in the Services section and in the structured data.
 const services = [
     {
+        img: "img/news/automatizaciones-con-ia.jpg",
+        icon: "workflow",
+        text: "Conectamos la IA con las herramientas que ya usas, como correo, agenda, repositorios y navegador, para que se encargue de las tareas repetitivas. Una persona aprueba lo importante y tus datos siguen bajo tu control.",
+        title: "Automatizaciones con IA",
+        text1: "Clasificamos correos y mensajes de clientes, preparamos borradores de respuesta y los enviamos al área correcta. Extraemos datos de PDF, facturas y correos para cargarlos a tu sistema sin digitar, reunimos información de varias fuentes en reportes periódicos para la gerencia y coordinamos reuniones y recordatorios de compromisos pendientes.",
+        text2: "La IA acelera, nuestros expertos validan. Cada automatización define qué aprueba una persona, qué datos puede ver la IA y qué queda registrado.",
+        text3: "Lo usamos a diario: en Koscrypt construimos con modelos de IA como Claude y Gemini nuestras propias herramientas internas, como un asistente de correo y agenda, un equipo de agentes de desarrollo que espera la aprobación del plan antes de cada cambio y una vigilancia de dependencias que alerta sobre vulnerabilidades conocidas. Son la prueba de lo que podemos construir para ti."
+    },
+    {
         img: "img/news/1.1.jpg",
         icon: "custom2",
         text: "Tu producto digital, construido más rápido y seguro desde el primer día. Nuestro equipo trabaja guiado por IA y tú ves avances reales en cada ciclo, sin necesidad de saber programar.",
