@@ -1,6 +1,6 @@
 import { Fragment, useEffect, useState } from "react";
 
-const skills = ["Ciberseguridad guiada por IA", "Ciberseguridad orientada a IA", "IA validada por expertos", "Pentesting y hacking ético", "Auditorías sin sorpresas", "Software seguro a la medida", "Gestión de riesgos con datos", "Continuidad de negocio"];
+const skills = ["Ciberseguridad guiada por IA", "Ciberseguridad orientada a IA", "IA validada por expertos", "Automatizaciones con IA","Pentesting y hacking ético", "Auditorías sin sorpresas", "Software seguro a la medida", "Gestión de riesgos con datos", "Continuidad de negocio"];
 
 export const RotateTextAnimation = () => {
   const [text, setText] = useState(0);

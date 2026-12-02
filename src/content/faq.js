@@ -10,7 +10,7 @@ const faq = [
     },
     {
         question: "¿Qué servicios ofrece Koscrypt?",
-        answer: "Análisis de vulnerabilidades, hacking ético y pentesting; auditorías internas y externas; gestión de riesgos con metodologías como ISO 31000, ISO/IEC 27005, NIST SP 800-30 y OCTAVE; continuidad de negocio; desarrollo de software a la medida y desarrollo como servicio. Todos los servicios están guiados por IA y validados por expertos.",
+        answer: "Automatizaciones con IA para las tareas repetitivas de tu equipo, con aprobación humana en lo importante; análisis de vulnerabilidades, hacking ético y pentesting; auditorías internas y externas; gestión de riesgos con metodologías como ISO 31000, ISO/IEC 27005, NIST SP 800-30 y OCTAVE; continuidad de negocio; desarrollo de software a la medida y desarrollo como servicio. Todos los servicios están guiados por IA y validados por expertos.",
     },
     {
         question: "¿En qué consiste el diagnóstico de seguridad gratuito?",
