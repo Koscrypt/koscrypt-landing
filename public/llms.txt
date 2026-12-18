@@ -24,6 +24,10 @@ Todos los servicios están guiados por IA y validados por expertos.
 - [Desarrollo como servicio](https://www.koscrypt.com/#servicios): modelo ágil por ciclos cortos en el que el cliente sigue el avance sin necesidad de conocimientos técnicos.
 - Continuidad de negocio, formación en seguridad y alineación con el marco COBIT.
 
+## Productos
+
+- [neoScanner](https://www.koscrypt.com/neoscanner/): escáner de documentos para Android, sin anuncios, sin marca de agua y sin suscripción. Los documentos se quedan en el teléfono; Pro es un pago único en Google Play que añade documentos ilimitados, reconocimiento de texto (OCR), búsqueda y nombre automático. [Política de privacidad](https://www.koscrypt.com/neoscanner/privacy/).
+
 ## Equipo y certificaciones
 
 Más de 15 años de experiencia en auditorías. Certificaciones del equipo: Certified in Cybersecurity (ISC2), Certified Ethical Hacker (CEH), auditor líder ISO 22301, auditor ISO/IEC 27001, TOGAF, COBIT Foundation, Google Cloud Engineer y Scrum Developer.

@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import React from 'react'
 import site from '../content/site'
 
@@ -7,7 +8,7 @@ export default function Footer() {
             <footer>
                 <div className="cavani_tm_footer">
                     <div className="copyright">
-                        <p>Copyright &copy; {new Date().getFullYear()} {site.legalName}</p>
+                        <p>Copyright &copy; {new Date().getFullYear()} {site.legalName} · <Link href="/neoscanner/">neoScanner</Link></p>
                     </div>
                     <div className="social">
                         <ul>
