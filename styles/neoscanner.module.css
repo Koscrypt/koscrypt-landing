@@ -1,0 +1,168 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fa;
+  color: #1d1d1f;
+  font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.brand img {
+  display: block;
+  height: 32px;
+  width: auto;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  color: #1e3a5f;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav a:hover,
+.nav a:focus-visible {
+  text-decoration: underline;
+}
+
+.main {
+  flex: 1;
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 8px 20px 48px;
+  box-sizing: border-box;
+}
+
+.main h1 {
+  font-family: Poppins, "Open Sans", sans-serif;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  line-height: 1.2;
+  margin: 24px 0 12px;
+  color: #1d1d1f;
+}
+
+.main h2 {
+  font-family: Poppins, "Open Sans", sans-serif;
+  font-size: 1.3rem;
+  margin: 36px 0 8px;
+  color: #1d1d1f;
+}
+
+.main p,
+.main li {
+  font-size: 1rem;
+  color: #3a3a40;
+}
+
+.main p {
+  margin: 0 0 12px;
+}
+
+.main ul {
+  padding-left: 1.2rem;
+  margin: 8px 0;
+  list-style: disc;
+}
+
+.main li {
+  margin: 4px 0;
+}
+
+.main a {
+  color: #1e3a5f;
+  text-decoration: underline;
+}
+
+.lead {
+  font-size: 1.15rem;
+  max-width: 640px;
+}
+
+.meta {
+  color: #6e6e73;
+  margin-top: 0;
+}
+
+.languages {
+  display: flex;
+  gap: 16px;
+  margin: 16px 0 0;
+}
+
+.section + .section {
+  border-top: 1px solid #d2d2d7;
+  margin-top: 48px;
+  padding-top: 8px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.screens {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.screens img {
+  width: 45%;
+  max-width: 220px;
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(30, 58, 95, 0.18);
+}
+
+.playButton {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: #1e3a5f;
+  color: #fff !important;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+.playButton:hover,
+.playButton:focus-visible {
+  background: #2c5282;
+}
+
+.footer {
+  text-align: center;
+  padding: 24px 20px;
+  color: #6e6e73;
+  font-size: 0.9rem;
+}
+
+.footer a {
+  color: inherit;
+}
+
+@media (min-width: 760px) {
+  .hero {
+    grid-template-columns: 1.1fr 1fr;
+  }
+}
