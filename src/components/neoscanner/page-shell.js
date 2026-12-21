@@ -5,7 +5,15 @@ import React from "react";
 import site from "../../content/site";
 import styles from "../../../styles/neoscanner.module.css";
 
-export default function PageShell({ title, description, path, lang = "es-CO", children }) {
+const NEOSCANNER_NAV = {
+  label: "neoScanner",
+  links: [
+    { href: "/neoscanner/", text: "neoScanner" },
+    { href: "/neoscanner/privacy/", text: "Privacidad" },
+  ],
+};
+
+export default function PageShell({ title, description, path, lang = "es-CO", nav = NEOSCANNER_NAV, children }) {
   const url = `${site.url}${path}`;
 
   return (
@@ -29,9 +37,12 @@ export default function PageShell({ title, description, path, lang = "es-CO", ch
         <Link href="/" className={styles.brand} aria-label="Koscrypt, ir al inicio">
           <Image src="/img/logo/koscrypt-logo-light.svg" alt="Koscrypt" width={142} height={32} priority />
         </Link>
-        <nav className={styles.nav} aria-label="neoScanner">
-          <Link href="/neoscanner/">neoScanner</Link>
-          <Link href="/neoscanner/privacy/">Privacidad</Link>
+        <nav className={styles.nav} aria-label={nav.label}>
+          {nav.links.map((link) => (
+            <Link key={link.href} href={link.href}>
+              {link.text}
+            </Link>
+          ))}
         </nav>
       </header>
 
