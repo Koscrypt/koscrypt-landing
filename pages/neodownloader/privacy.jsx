@@ -24,7 +24,7 @@ export default function NeoDownloaderPrivacy() {
 
       <section id="es" lang="es" className={styles.section}>
         <h1>Política de privacidad de neoDownloader</h1>
-        <p className={styles.meta}>Vigente desde el 21 de diciembre de 2026 · Publicada por Koscrypt</p>
+        <p className={styles.meta}>Vigente desde el 23 de diciembre de 2026 · Publicada por Koscrypt</p>
 
         <p>neoDownloader es un descargador de videos para Android. No tiene cuentas, ni anuncios, ni servidores propios. Esta política explica qué pasa con tu información cuando la usas.</p>
 
@@ -32,10 +32,18 @@ export default function NeoDownloaderPrivacy() {
         <ul>
           <li>Los videos descargados se guardan en la carpeta Movies/neoDownloader de tu dispositivo, y las descargas de solo audio en Music/neoDownloader. Ahí los ven tu galería, tu reproductor de música y las demás apps con acceso a tus archivos multimedia.</li>
           <li>Los videos que mueves a la carpeta privada (Pro) se guardan en el almacenamiento privado de la app y no aparecen en la galería. No están cifrados.</li>
-          <li>La app guarda en el dispositivo una lista de tus descargas: los títulos, los enlaces de origen, la página donde los encontraste y las carpetas que creaste. También guarda tus ajustes.</li>
+          <li>La app guarda en el dispositivo una lista de tus descargas: los títulos, los enlaces de origen, la página donde los encontraste, las carpetas que creaste, cuánto dura cada video o audio y dónde lo dejaste. También guarda tus ajustes.</li>
           <li>Nada de esto se nos envía a nosotros ni a nadie más.</li>
-          <li>Si activaste la copia de seguridad de Android, Android puede incluir tus ajustes en tu propia copia de seguridad de Google. La lista de descargas, la carpeta privada, los datos de navegación y el estado de Pro nunca se incluyen en las copias de seguridad ni en las transferencias entre dispositivos. No tenemos acceso a tu copia de seguridad.</li>
-          <li>Al desinstalar la app se borran la lista de descargas, los ajustes, los datos de navegación y la carpeta privada. Los archivos de Movies/neoDownloader y Music/neoDownloader se quedan en tu dispositivo. Saca antes de la carpeta privada lo que quieras conservar.</li>
+          <li>Si activaste la copia de seguridad de Android, Android puede incluir tus ajustes en tu propia copia de seguridad de Google. La lista de descargas, el punto donde dejaste cada video, la carpeta privada, los datos de navegación y el estado de Pro nunca se incluyen en las copias de seguridad ni en las transferencias entre dispositivos. No tenemos acceso a tu copia de seguridad.</li>
+          <li>Al borrar una descarga, sale de la lista. Al desinstalar la app, o al borrar sus datos en los ajustes de Android, se borra todo lo que la app guarda: la lista de descargas, el punto donde dejaste cada video, los ajustes, los datos de navegación y la carpeta privada. Los archivos de Movies/neoDownloader y Music/neoDownloader se quedan en tu dispositivo. Saca antes de la carpeta privada lo que quieras conservar.</li>
+        </ul>
+
+        <h2>Videos que ya están en tu dispositivo</h2>
+        <ul>
+          <li>También puedes reproducir videos que no descargaste con la app: elige uno, añade una carpeta o ábrelo desde otra app. La app solo ve los videos y las carpetas que tú elijas. Los reproduce, y nunca los mueve, renombra, borra ni copia.</li>
+          <li>De los últimos 500 de esos videos, la app guarda en tu dispositivo dónde están, cuánto duran, cuándo los reprodujiste y dónde los dejaste, para que puedas seguir más tarde.</li>
+          <li>Puedes quitar una carpeta de la lista cuando quieras, y la app deja de tener acceso a ella.</li>
+          <li>Si abres un video que está en una app de almacenamiento en la nube, esa app puede descargarlo. Se aplica su propia política de privacidad.</li>
         </ul>
 
         <h2>Navegación y descargas</h2>
@@ -57,7 +65,7 @@ export default function NeoDownloaderPrivacy() {
         <h2>Permisos</h2>
         <ul>
           <li>Internet: para abrir los sitios que visitas y descargar los archivos que eliges.</li>
-          <li>Notificaciones: para mostrar el progreso de una descarga mientras dura. Puedes desactivarlas en los ajustes de Android.</li>
+          <li>Notificaciones: para mostrar el progreso de una descarga y avisarte cuando termina. Puedes desactivarlas en los ajustes de Android.</li>
           <li>Desbloqueo de la carpeta privada: la app pide a Android que confirme que eres tú con tu huella u otro dato biométrico, o con el bloqueo de pantalla (PIN, patrón o contraseña). Android hace la comprobación, y la app nunca recibe ni guarda esos datos.</li>
         </ul>
         <p>La app no pide permisos de cámara, micrófono, contactos, ubicación ni almacenamiento.</p>
@@ -71,7 +79,7 @@ export default function NeoDownloaderPrivacy() {
 
       <section id="en" lang="en" className={styles.section}>
         <h1>neoDownloader privacy policy</h1>
-        <p className={styles.meta}>Effective December 21, 2026 · Published by Koscrypt</p>
+        <p className={styles.meta}>Effective December 23, 2026 · Published by Koscrypt</p>
 
         <p>neoDownloader is a video downloader for Android. It has no accounts, no ads and no servers of its own. This policy explains what happens to your information when you use it.</p>
 
@@ -79,10 +87,18 @@ export default function NeoDownloaderPrivacy() {
         <ul>
           <li>Downloaded videos are saved in the Movies/neoDownloader folder on your device, and audio-only downloads in Music/neoDownloader. Your gallery, your music player and other apps with access to your media can see them there.</li>
           <li>Videos you move to the private folder (Pro) are kept in the app&apos;s private storage and hidden from the gallery. They are not encrypted.</li>
-          <li>The app keeps a list of your downloads on the device: titles, the links they came from, the page you found them on, and the folders you made. It also stores your settings.</li>
+          <li>The app keeps a list of your downloads on the device: titles, the links they came from, the page you found them on, the folders you made, how long each video or audio is and where you left it. It also stores your settings.</li>
           <li>None of this is ever sent to us or to anyone else.</li>
-          <li>If you turned on Android backup, Android may include your settings in your own Google backup. The download list, the private folder, browsing data and your Pro status are never included in backups or device-to-device transfers. We have no access to your backup.</li>
-          <li>Uninstalling the app deletes the download list, the settings, browsing data and the private folder. Files in Movies/neoDownloader and Music/neoDownloader stay on your device. Move anything you want to keep out of the private folder first.</li>
+          <li>If you turned on Android backup, Android may include your settings in your own Google backup. The download list, the places where you left your videos, the private folder, browsing data and your Pro status are never included in backups or device-to-device transfers. We have no access to your backup.</li>
+          <li>Deleting a download removes it from the list. Uninstalling the app, or clearing its data in Android settings, deletes everything the app keeps: the download list, the places where you left your videos, the settings, browsing data and the private folder. Files in Movies/neoDownloader and Music/neoDownloader stay on your device. Move anything you want to keep out of the private folder first.</li>
+        </ul>
+
+        <h2>Videos already on your device</h2>
+        <ul>
+          <li>You can also play videos that you did not download with the app: choose one, add a folder, or open one from another app. The app sees only the videos and folders you choose. It plays them, and never moves, renames, deletes or copies them.</li>
+          <li>For the last 500 of these videos, the app keeps on your device their location, how long they are, when you played them and where you left them, so that you can continue later.</li>
+          <li>You can take a folder off the list at any time, and the app stops having access to it.</li>
+          <li>If you open a video that lives in a cloud storage app, that app may download it. Its own privacy policy applies.</li>
         </ul>
 
         <h2>Browsing and downloading</h2>
@@ -104,7 +120,7 @@ export default function NeoDownloaderPrivacy() {
         <h2>Permissions</h2>
         <ul>
           <li>Internet: to open the sites you visit and download the files you choose.</li>
-          <li>Notifications: to show the progress of a download while it runs. You can turn them off in Android settings.</li>
+          <li>Notifications: to show the progress of a download and tell you when it finishes. You can turn them off in Android settings.</li>
           <li>Private folder unlock: the app asks Android to confirm it is you with your fingerprint or other biometrics, or with your screen lock (PIN, pattern or password). Android handles the check, and the app never receives or stores any of it.</li>
         </ul>
         <p>The app does not request camera, microphone, contacts, location or storage permissions.</p>
