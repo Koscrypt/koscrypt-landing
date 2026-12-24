@@ -24,7 +24,7 @@ export default function NeoDownloaderPrivacy() {
 
       <section id="es" lang="es" className={styles.section}>
         <h1>Política de privacidad de neoDownloader</h1>
-        <p className={styles.meta}>Vigente desde el 23 de diciembre de 2026 · Publicada por Koscrypt</p>
+        <p className={styles.meta}>Vigente desde el 24 de diciembre de 2026 · Publicada por Koscrypt</p>
 
         <p>neoDownloader es un descargador de videos para Android. No tiene cuentas, ni anuncios, ni servidores propios. Esta política explica qué pasa con tu información cuando la usas.</p>
 
@@ -40,7 +40,9 @@ export default function NeoDownloaderPrivacy() {
 
         <h2>Videos que ya están en tu dispositivo</h2>
         <ul>
-          <li>También puedes reproducir videos que no descargaste con la app: elige uno, añade una carpeta o ábrelo desde otra app. La app solo ve los videos y las carpetas que tú elijas. Los reproduce, y nunca los mueve, renombra, borra ni copia.</li>
+          <li>También puedes reproducir videos que no descargaste con la app: elige uno, añade una carpeta o ábrelo desde otra app. La app solo ve los videos y las carpetas que tú elijas. Al reproducirlos no los modifica.</li>
+          <li>Con Pro también puedes guardar una copia de esos videos en tus carpetas o en la carpeta privada. La copia se hace en tu dispositivo, nosotros nunca la recibimos y la app la guarda como una descarga más.</li>
+          <li>La app solo borra un original si se lo pides después de guardar su copia. En los videos de una carpeta que añadiste, Android también te lo pregunta antes; en Android 10 la app no los borra.</li>
           <li>De los últimos 500 de esos videos, la app guarda en tu dispositivo dónde están, cuánto duran, cuándo los reprodujiste y dónde los dejaste, para que puedas seguir más tarde.</li>
           <li>Puedes quitar una carpeta de la lista cuando quieras, y la app deja de tener acceso a ella.</li>
           <li>Si abres un video que está en una app de almacenamiento en la nube, esa app puede descargarlo. Se aplica su propia política de privacidad.</li>
@@ -65,7 +67,7 @@ export default function NeoDownloaderPrivacy() {
         <h2>Permisos</h2>
         <ul>
           <li>Internet: para abrir los sitios que visitas y descargar los archivos que eliges.</li>
-          <li>Notificaciones: para mostrar el progreso de una descarga y avisarte cuando termina. Puedes desactivarlas en los ajustes de Android.</li>
+          <li>Notificaciones: para mostrar el progreso de una descarga y avisarte cuando termina. Puedes desactivarlas en los ajustes de Android. Con Pro, una notificación también muestra el título y los controles de lo que sigue sonando al salir de la app, incluso con la pantalla bloqueada. Los videos de la carpeta privada nunca aparecen ahí.</li>
           <li>Desbloqueo de la carpeta privada: la app pide a Android que confirme que eres tú con tu huella u otro dato biométrico, o con el bloqueo de pantalla (PIN, patrón o contraseña). Android hace la comprobación, y la app nunca recibe ni guarda esos datos.</li>
         </ul>
         <p>La app no pide permisos de cámara, micrófono, contactos, ubicación ni almacenamiento.</p>
@@ -79,7 +81,7 @@ export default function NeoDownloaderPrivacy() {
 
       <section id="en" lang="en" className={styles.section}>
         <h1>neoDownloader privacy policy</h1>
-        <p className={styles.meta}>Effective December 23, 2026 · Published by Koscrypt</p>
+        <p className={styles.meta}>Effective December 24, 2026 · Published by Koscrypt</p>
 
         <p>neoDownloader is a video downloader for Android. It has no accounts, no ads and no servers of its own. This policy explains what happens to your information when you use it.</p>
 
@@ -95,7 +97,9 @@ export default function NeoDownloaderPrivacy() {
 
         <h2>Videos already on your device</h2>
         <ul>
-          <li>You can also play videos that you did not download with the app: choose one, add a folder, or open one from another app. The app sees only the videos and folders you choose. It plays them, and never moves, renames, deletes or copies them.</li>
+          <li>You can also play videos that you did not download with the app: choose one, add a folder, or open one from another app. The app sees only the videos and folders you choose. Playing them does not change them.</li>
+          <li>With Pro you can also save a copy of these videos in your folders or in the private folder. The copy is made on your device, we never receive it, and the app keeps it like any other download.</li>
+          <li>The app deletes an original only when you ask for it after its copy is saved. For videos in a folder you added, Android also asks you first; on Android 10 the app does not delete them.</li>
           <li>For the last 500 of these videos, the app keeps on your device their location, how long they are, when you played them and where you left them, so that you can continue later.</li>
           <li>You can take a folder off the list at any time, and the app stops having access to it.</li>
           <li>If you open a video that lives in a cloud storage app, that app may download it. Its own privacy policy applies.</li>
@@ -120,7 +124,7 @@ export default function NeoDownloaderPrivacy() {
         <h2>Permissions</h2>
         <ul>
           <li>Internet: to open the sites you visit and download the files you choose.</li>
-          <li>Notifications: to show the progress of a download and tell you when it finishes. You can turn them off in Android settings.</li>
+          <li>Notifications: to show the progress of a download and tell you when it finishes. You can turn them off in Android settings. With Pro, a notification also shows the title and the controls of what keeps playing when you leave the app, on the lock screen too. Videos of the private folder never appear there.</li>
           <li>Private folder unlock: the app asks Android to confirm it is you with your fingerprint or other biometrics, or with your screen lock (PIN, pattern or password). Android handles the check, and the app never receives or stores any of it.</li>
         </ul>
         <p>The app does not request camera, microphone, contacts, location or storage permissions.</p>
